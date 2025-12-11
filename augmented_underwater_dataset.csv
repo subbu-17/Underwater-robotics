@@ -1,0 +1,501 @@
+Transmission Method,Region,Depth (m),Water Temp (°C),Salinity (ppt),Current Speed (m/s),Seafloor Type,Thermocline,Available Bandwidth (kHz),Operating Frequency (kHz),Bandwidth Variability,Surface Required,Use Case,Security Classification,Data Size (bytes),bandwidth_kbps,latency_ms,snr_db,power_level,urgency_level,depth_m,algorithm_name
+Cable,Deep Ocean,731,23.7,36.0,0.63,Trench,Yes,16.3,19.2,Stable,No,Routine Message,High,8192,16300.0,152,5.97086836073558,medium,high,731,ECC-256
+ELF/VLF,Deep Ocean,304,24.6,30.7,1.17,Rocky,Yes,15.6,24.0,High,No,Stealth Command,High,1024,15600.0,485,12.58163786683057,medium,high,304,AES-256
+Satellite,Deep Ocean,496,8.0,33.6,0.47,Rocky,Yes,16.2,18.4,Moderate,Yes,Data Upload,Medium,4096,16200.0,398,18.427060679916387,low,medium,496,ChaCha20
+Satellite,Deep Ocean,433,25.2,36.9,1.24,Trench,Yes,18.0,5.8,High,Yes,Stealth Command,Low,2048,18000.0,320,13.166281044901021,low,low,433,ChaCha20
+Satellite,Coastal,145,1.3,34.2,0.11,Rocky,No,11.9,6.1,High,Yes,Emergency,Low,256,11900.0,156,25.696725094689718,high,low,145,Kyber
+Cable,Coastal,595,3.3,31.2,1.85,Trench,Yes,14.4,10.9,Stable,No,Emergency,High,256,14400.0,121,11.788572895493548,high,high,595,AES-256
+Cable,Arctic,91,-0.1,35.8,1.95,Sandy,No,15.3,17.8,Stable,No,Stealth Command,Low,2048,15300.0,238,29.131295759769245,low,low,91,ChaCha20
+Satellite,Arctic,399,27.6,36.2,1.62,Ridge,No,3.4,25.9,High,Yes,Stealth Command,Low,256,3400.0,70,16.431629040343214,low,low,399,ChaCha20
+Acoustic,Temperate,141,11.9,34.1,1.96,Ridge,No,9.0,12.4,Moderate,No,Routine Message,High,512,9000.0,152,26.050576875299534,high,medium,141,AES-256
+Satellite,Temperate,817,29.6,32.4,0.87,Sandy,No,17.5,18.0,High,Yes,Emergency,Low,4096,17500.0,171,9.859500849871825,medium,low,817,ECC-256
+Acoustic,Tropical,369,24.9,33.4,1.52,Ridge,No,16.7,23.3,Moderate,No,Routine Message,High,1024,16700.0,264,15.283847626416964,low,medium,369,ChaCha20
+Satellite,Tropical,515,19.2,34.2,0.61,Sandy,No,10.8,6.5,Stable,Yes,Data Upload,Medium,256,10800.0,380,22.487805269179844,high,high,515,AES-256
+Satellite,Temperate,934,19.2,36.1,1.09,Rocky,Yes,1.9,8.6,Moderate,Yes,Stealth Command,High,2048,1900.0,137,8.458827310445034,medium,low,934,ECC-256
+ELF/VLF,Tropical,792,-0.6,37.5,0.83,Sandy,Yes,10.1,17.2,High,No,Data Upload,Medium,4096,10100.0,422,8.318635556074245,low,high,792,ChaCha20
+ELF/VLF,Arctic,713,-0.1,35.5,0.44,Trench,Yes,7.3,11.2,Stable,No,Stealth Command,High,2048,7300.0,149,29.238421677853975,medium,high,713,AES-256
+ELF/VLF,Temperate,789,29.0,37.1,1.26,Ridge,No,8.3,16.2,Moderate,No,Routine Message,High,256,8300.0,409,22.8648776044988,high,low,789,Kyber
+Satellite,Temperate,182,29.6,36.8,1.55,Muddy,Yes,8.4,22.3,High,Yes,Routine Message,High,256,8400.0,201,6.0266879191968945,low,low,182,ChaCha20
+Cable,Tropical,225,28.7,37.5,0.68,Trench,No,15.6,10.7,Moderate,No,Emergency,High,512,15600.0,180,14.970522536119864,medium,high,225,AES-256
+Cable,Deep Ocean,925,-1.6,30.4,0.31,Rocky,No,14.5,28.5,Moderate,No,Data Upload,Low,8192,14500.0,199,15.838018439518551,low,low,925,ChaCha20
+ELF/VLF,Temperate,259,24.6,33.4,1.7,Muddy,Yes,3.7,15.3,High,No,Stealth Command,Medium,2048,3700.0,358,23.601066074977883,medium,medium,259,AES-256
+ELF/VLF,Temperate,313,10.6,34.0,0.81,Rocky,Yes,3.6,12.0,High,No,Stealth Command,Medium,512,3600.0,307,11.27151318366653,high,medium,313,AES-256
+ELF/VLF,Temperate,295,11.3,32.4,1.97,Rocky,Yes,7.0,11.9,Stable,No,Routine Message,High,8192,7000.0,393,9.608341858284252,high,low,295,ECC-256
+Cable,Tropical,203,14.8,32.8,0.8,Muddy,Yes,18.3,25.0,Stable,No,Routine Message,High,512,18300.0,463,7.021824165429942,low,high,203,ChaCha20
+Acoustic,Tropical,780,14.0,34.6,0.24,Sandy,No,2.7,20.8,Stable,No,Stealth Command,Medium,512,2700.0,343,15.707861873502694,medium,low,780,AES-256
+Cable,Tropical,647,20.2,34.3,0.41,Trench,No,5.7,28.0,High,No,Emergency,Medium,256,5700.0,435,22.21249751913416,low,low,647,ChaCha20
+Satellite,Arctic,94,18.0,36.4,0.53,Ridge,Yes,16.1,16.9,Moderate,Yes,Emergency,Medium,256,16100.000000000002,241,6.45483988771109,low,high,94,ChaCha20
+Acoustic,Temperate,194,20.0,37.2,0.33,Ridge,No,13.3,7.2,Stable,No,Emergency,High,4096,13300.0,493,27.88034319066201,medium,high,194,AES-256
+Acoustic,Arctic,57,11.8,33.8,1.12,Trench,Yes,18.2,27.5,Moderate,No,Data Upload,Medium,4096,18200.0,326,16.05880574327761,medium,medium,57,AES-256
+ELF/VLF,Deep Ocean,748,18.5,31.7,0.17,Sandy,Yes,3.8,17.9,Moderate,No,Data Upload,Medium,512,3800.0,210,10.99468397893508,medium,high,748,AES-256
+ELF/VLF,Deep Ocean,652,1.8,30.5,1.11,Sandy,No,11.8,27.7,Stable,No,Stealth Command,Low,512,11800.0,363,7.346832252032294,high,medium,652,ECC-256
+ELF/VLF,Deep Ocean,401,10.2,32.9,0.72,Ridge,No,7.7,4.7,High,No,Routine Message,Medium,4096,7700.0,71,9.571649927682683,low,high,401,ChaCha20
+Acoustic,Deep Ocean,116,16.2,31.6,1.99,Sandy,Yes,13.8,13.0,Moderate,No,Routine Message,High,8192,13800.0,302,28.365349933492745,low,low,116,ChaCha20
+Satellite,Tropical,783,18.5,37.0,1.35,Muddy,Yes,6.7,13.6,High,Yes,Routine Message,Medium,4096,6700.0,285,20.956764846083757,high,medium,783,AES-256
+Satellite,Coastal,947,10.2,37.7,1.19,Trench,No,3.4,9.7,High,Yes,Routine Message,High,8192,3400.0,394,17.917406435664166,medium,medium,947,AES-256
+Acoustic,Temperate,882,13.4,31.1,0.82,Sandy,No,5.0,13.2,High,No,Data Upload,Medium,512,5000.0,98,21.42778321250417,high,medium,882,AES-256
+Acoustic,Temperate,117,5.0,30.8,0.17,Ridge,No,15.2,26.8,Moderate,No,Stealth Command,Medium,4096,15200.0,108,15.891822466947277,high,low,117,AES-256
+Satellite,Temperate,789,29.7,30.7,1.81,Sandy,Yes,2.5,17.6,High,Yes,Data Upload,Low,8192,2500.0,219,23.250982914045462,high,low,789,Kyber
+ELF/VLF,Arctic,632,8.8,32.4,1.18,Trench,No,3.2,22.2,Stable,No,Data Upload,Low,512,3200.0,237,6.19290319229122,low,low,632,ChaCha20
+Cable,Tropical,690,8.7,31.4,1.66,Sandy,No,7.6,2.0,Stable,No,Routine Message,Medium,2048,7600.0,320,19.150930262351906,high,low,690,AES-256
+Cable,Temperate,727,22.4,33.5,1.06,Ridge,No,1.0,23.6,Stable,No,Data Upload,High,256,1000.0,239,8.966161191062277,low,low,727,ChaCha20
+Satellite,Temperate,929,21.7,36.3,0.6,Ridge,No,3.5,24.1,Stable,Yes,Stealth Command,Medium,256,3500.0,495,8.004116195141055,low,medium,929,ChaCha20
+ELF/VLF,Arctic,76,17.9,37.9,1.48,Sandy,No,4.6,21.9,High,No,Stealth Command,High,256,4600.0,224,13.546991667910039,low,low,76,ChaCha20
+Acoustic,Tropical,94,24.4,30.5,0.63,Muddy,Yes,5.7,16.9,Stable,No,Data Upload,Low,2048,5700.0,495,7.294976645336047,medium,medium,94,ECC-256
+Acoustic,Deep Ocean,276,4.8,34.7,0.69,Muddy,No,8.5,11.1,Stable,No,Stealth Command,Medium,4096,8500.0,100,7.353924706714003,low,low,276,ChaCha20
+Satellite,Tropical,659,9.0,36.1,1.36,Rocky,No,19.6,1.7,Stable,Yes,Emergency,Medium,512,19600.0,413,12.785332734782354,low,high,659,ChaCha20
+Satellite,Arctic,834,29.9,37.0,0.62,Ridge,Yes,17.5,15.4,Moderate,Yes,Data Upload,High,256,17500.0,104,29.487763215537715,medium,medium,834,AES-256
+Cable,Arctic,715,2.0,35.6,0.69,Rocky,No,5.9,17.3,High,No,Stealth Command,Low,8192,5900.0,293,9.383256747233464,low,high,715,ChaCha20
+ELF/VLF,Tropical,96,18.6,34.1,1.5,Sandy,Yes,7.4,19.2,Stable,No,Stealth Command,Medium,8192,7400.0,369,5.429027545793756,high,medium,96,ECC-256
+Cable,Tropical,455,18.6,37.7,0.52,Ridge,Yes,12.7,12.8,High,No,Emergency,Medium,2048,12700.0,180,24.084110575097775,high,high,455,AES-256
+ELF/VLF,Coastal,534,6.4,37.5,1.56,Ridge,No,11.3,29.2,Stable,No,Data Upload,High,2048,11300.0,356,25.172824426269486,low,low,534,ChaCha20
+Satellite,Temperate,509,24.9,36.7,1.33,Muddy,No,3.1,17.1,Moderate,Yes,Data Upload,Medium,1024,3100.0,184,13.65760802723502,medium,low,509,AES-256
+Satellite,Arctic,515,2.5,37.1,0.57,Ridge,Yes,2.2,10.4,High,Yes,Routine Message,Low,4096,2200.0,70,16.616845323490285,high,low,515,AES-256
+Satellite,Coastal,86,13.5,34.7,0.54,Ridge,Yes,19.3,25.4,Stable,Yes,Emergency,High,1024,19300.0,378,21.244342066069084,medium,medium,86,AES-256
+ELF/VLF,Temperate,776,19.3,34.6,0.53,Ridge,No,8.6,25.6,Stable,No,Stealth Command,Medium,512,8600.0,216,6.201473104925843,medium,high,776,ECC-256
+Acoustic,Deep Ocean,377,14.1,36.5,1.04,Sandy,No,2.1,19.5,Moderate,No,Stealth Command,Medium,2048,2100.0,323,28.72864328978465,high,low,377,Kyber
+Cable,Deep Ocean,853,17.1,33.6,0.2,Rocky,Yes,11.8,21.5,Stable,No,Routine Message,Medium,1024,11800.0,437,27.167009682451187,medium,high,853,AES-256
+Cable,Coastal,712,1.0,36.2,0.98,Muddy,No,1.3,17.7,Moderate,No,Stealth Command,Medium,4096,1300.0,138,11.52234058354285,high,high,712,AES-256
+Acoustic,Deep Ocean,149,9.4,30.0,0.9,Trench,No,16.3,6.3,Stable,No,Emergency,Low,1024,16300.0,365,5.382613507259618,medium,low,149,ECC-256
+ELF/VLF,Temperate,84,28.2,32.8,0.44,Trench,Yes,4.1,11.0,Moderate,No,Emergency,High,8192,4100.0,63,28.335907701987075,high,low,84,Kyber
+Acoustic,Temperate,688,24.7,34.1,0.74,Trench,No,14.8,29.6,Stable,No,Data Upload,High,1024,14800.0,291,17.52599709788148,low,high,688,ChaCha20
+Satellite,Arctic,307,-1.2,31.2,0.53,Ridge,Yes,15.1,27.4,High,Yes,Data Upload,Medium,8192,15100.0,314,18.48443621000156,high,low,307,AES-256
+Cable,Deep Ocean,70,28.4,34.7,0.72,Trench,No,5.4,16.6,Moderate,No,Emergency,High,512,5400.0,395,22.099094234953526,high,low,70,Kyber
+Acoustic,Coastal,120,12.6,32.2,0.63,Sandy,Yes,5.0,14.5,Moderate,No,Data Upload,Medium,2048,5000.0,102,20.396279109747844,high,low,120,Kyber
+Satellite,Temperate,410,0.5,35.3,1.13,Ridge,Yes,7.4,7.0,High,Yes,Routine Message,Low,8192,7400.0,435,28.59729011401893,high,medium,410,AES-256
+ELF/VLF,Coastal,231,1.6,32.7,1.15,Rocky,Yes,4.7,12.3,Moderate,No,Routine Message,Medium,8192,4700.0,389,28.606289928129183,medium,high,231,AES-256
+Cable,Arctic,535,7.9,37.5,1.47,Sandy,No,3.3,20.2,Stable,No,Routine Message,Medium,8192,3300.0,141,26.679973338875094,low,high,535,ChaCha20
+ELF/VLF,Deep Ocean,752,0.5,31.6,0.39,Rocky,No,13.0,19.8,High,No,Emergency,Low,1024,13000.0,416,20.910089936150282,high,medium,752,AES-256
+ELF/VLF,Arctic,987,26.2,38.0,1.71,Trench,No,18.6,1.5,High,No,Stealth Command,High,2048,18600.0,493,25.023732367059992,medium,high,987,AES-256
+ELF/VLF,Arctic,283,1.0,31.2,1.71,Sandy,Yes,1.3,20.2,Moderate,No,Emergency,Medium,1024,1300.0,477,21.929208559574544,low,low,283,ChaCha20
+ELF/VLF,Coastal,822,8.5,30.5,1.97,Sandy,Yes,14.4,3.2,Moderate,No,Routine Message,High,512,14400.0,313,19.334176041798333,low,high,822,ChaCha20
+ELF/VLF,Temperate,602,22.8,32.2,1.13,Trench,No,18.3,3.5,High,No,Data Upload,High,2048,18300.0,480,8.212508830847755,low,low,602,ChaCha20
+Acoustic,Deep Ocean,411,8.4,33.4,0.1,Ridge,No,19.4,3.4,High,No,Stealth Command,Medium,4096,19400.0,84,25.280104418400075,low,medium,411,ChaCha20
+Satellite,Temperate,311,7.4,36.6,0.98,Rocky,Yes,13.4,16.3,Moderate,Yes,Stealth Command,High,2048,13400.0,255,25.515986893598885,high,low,311,Kyber
+Cable,Coastal,55,11.4,35.7,1.02,Ridge,No,5.3,1.5,High,No,Routine Message,Medium,512,5300.0,130,20.64849175253932,high,high,55,AES-256
+Satellite,Deep Ocean,71,21.4,37.1,1.3,Muddy,No,11.4,11.5,Moderate,Yes,Routine Message,Low,2048,11400.0,469,25.5106710942817,medium,high,71,AES-256
+Acoustic,Tropical,645,15.7,30.1,0.77,Sandy,Yes,14.1,12.1,Moderate,No,Data Upload,Low,8192,14100.0,99,21.2871192964447,medium,high,645,AES-128
+Acoustic,Arctic,962,9.5,35.0,1.84,Ridge,No,2.7,20.1,Moderate,No,Emergency,High,512,2700.0,409,10.167108996918635,medium,medium,962,AES-256
+Cable,Deep Ocean,595,18.3,30.4,0.29,Muddy,No,5.0,7.5,High,No,Emergency,Low,256,5000.0,437,11.849028183028345,low,medium,595,ChaCha20
+ELF/VLF,Tropical,378,21.1,36.5,1.61,Ridge,No,1.2,3.1,Moderate,No,Stealth Command,Medium,1024,1200.0,51,10.364727992709353,low,high,378,ChaCha20
+Satellite,Temperate,510,26.1,31.4,1.91,Trench,No,13.2,1.1,Stable,Yes,Data Upload,Medium,512,13200.0,439,14.431477080699397,high,low,510,AES-256
+Cable,Coastal,942,8.8,31.6,1.68,Ridge,Yes,10.4,13.6,Stable,No,Stealth Command,Low,2048,10400.0,103,5.974078307755841,low,medium,942,ChaCha20
+Satellite,Deep Ocean,672,9.9,34.0,1.82,Rocky,Yes,18.1,21.6,Moderate,Yes,Stealth Command,High,512,18100.0,155,20.45634710844732,low,high,672,ChaCha20
+Satellite,Coastal,134,10.5,31.1,0.79,Muddy,Yes,7.6,12.1,Stable,Yes,Routine Message,Medium,4096,7600.0,309,13.413855372218162,low,high,134,ChaCha20
+Acoustic,Temperate,596,13.8,31.2,1.51,Ridge,Yes,11.6,18.1,Moderate,No,Data Upload,High,8192,11600.0,359,21.393065884518553,medium,medium,596,AES-256
+ELF/VLF,Deep Ocean,367,0.5,35.7,0.85,Rocky,Yes,14.4,14.6,Stable,No,Stealth Command,High,4096,14400.0,240,14.634915524139126,medium,medium,367,AES-256
+Satellite,Deep Ocean,181,11.5,34.7,1.19,Rocky,Yes,15.6,25.0,Stable,Yes,Routine Message,Medium,8192,15600.0,451,22.040341724319745,high,medium,181,AES-256
+Acoustic,Deep Ocean,334,12.4,37.6,0.14,Muddy,Yes,11.7,19.4,Stable,No,Data Upload,Medium,512,11700.0,267,13.515614236606,low,low,334,ChaCha20
+Acoustic,Deep Ocean,927,18.8,38.0,1.0,Ridge,Yes,4.0,7.4,Moderate,No,Stealth Command,High,8192,4000.0,93,11.517363205897578,low,low,927,ChaCha20
+Acoustic,Arctic,930,29.9,35.5,0.41,Sandy,Yes,13.3,1.9,High,No,Emergency,High,1024,13300.0,211,17.400936357335155,high,high,930,AES-256
+Cable,Arctic,802,8.2,30.1,1.01,Trench,Yes,18.8,9.6,Moderate,No,Stealth Command,High,2048,18800.0,251,22.322258967298485,low,medium,802,ChaCha20
+Satellite,Deep Ocean,268,-1.4,34.4,0.94,Muddy,Yes,15.3,8.6,Stable,Yes,Routine Message,Medium,8192,15300.0,495,13.708415111329934,low,low,268,ChaCha20
+Satellite,Tropical,687,15.3,35.5,1.78,Trench,Yes,5.5,6.9,Moderate,Yes,Stealth Command,Low,1024,5500.0,319,28.416203796392683,medium,medium,687,AES-256
+Satellite,Coastal,451,3.0,35.3,0.63,Trench,Yes,1.3,8.5,Stable,Yes,Stealth Command,Medium,512,1300.0,400,5.979658166891157,high,high,451,ECC-256
+Acoustic,Coastal,880,16.7,31.9,1.5,Sandy,No,18.4,11.2,High,No,Stealth Command,High,4096,18400.0,353,15.448650792889469,high,low,880,AES-256
+Satellite,Arctic,218,29.5,37.9,0.47,Trench,No,17.2,1.9,High,Yes,Emergency,High,512,17200.0,320,29.189513788006188,high,low,218,Kyber
+Cable,Arctic,272,28.1,37.2,1.47,Muddy,Yes,19.8,1.7,High,No,Routine Message,Medium,2048,19800.0,264,18.699297081202182,high,low,272,AES-256
+Cable,Deep Ocean,700,-0.8,31.1,0.26,Ridge,No,5.1,2.4,High,No,Routine Message,Medium,8192,5100.0,301,15.586773557702964,medium,high,700,AES-256
+Cable,Tropical,143,14.0,32.9,0.99,Trench,Yes,7.5,20.5,High,No,Data Upload,Low,256,7500.0,239,19.213007093748956,medium,medium,143,AES-256
+Cable,Deep Ocean,301,22.0,31.6,1.75,Ridge,No,5.7,17.0,High,No,Routine Message,Low,256,5700.0,345,19.398114381452118,low,low,301,ChaCha20
+Satellite,Arctic,534,24.7,36.4,1.36,Muddy,Yes,8.2,22.7,Moderate,Yes,Routine Message,Medium,1024,8200.0,262,23.291193882491005,low,high,534,ChaCha20
+Satellite,Coastal,277,28.9,34.7,0.22,Muddy,No,7.9,5.5,Stable,Yes,Stealth Command,Medium,8192,7900.0,257,8.19224323556164,low,medium,277,ChaCha20
+ELF/VLF,Coastal,546,14.1,36.6,1.26,Ridge,No,13.8,26.7,Stable,No,Routine Message,Medium,2048,13800.0,286,11.250411230402616,low,high,546,ChaCha20
+ELF/VLF,Arctic,401,0.6,37.3,1.93,Trench,Yes,1.5,15.2,Stable,No,Emergency,High,512,1500.0,387,19.513600308597745,medium,medium,401,AES-256
+Cable,Deep Ocean,744,8.5,32.2,0.34,Ridge,Yes,4.1,8.4,Moderate,No,Data Upload,High,512,4100.0,416,26.67791518024305,high,high,744,AES-256
+Acoustic,Tropical,885,23.5,33.0,0.48,Trench,No,19.5,3.1,High,No,Data Upload,High,256,19500.0,102,19.04666730359434,medium,medium,885,AES-256
+ELF/VLF,Coastal,937,24.8,36.0,0.57,Muddy,No,12.3,7.1,Moderate,No,Emergency,Low,256,12300.0,329,10.964921494758505,low,low,937,ChaCha20
+Cable,Arctic,213,28.2,36.0,1.04,Trench,No,5.6,5.2,Stable,No,Stealth Command,High,512,5600.0,459,21.996119497506147,medium,medium,213,AES-256
+Satellite,Deep Ocean,874,10.7,35.2,1.52,Muddy,Yes,2.5,24.3,Stable,Yes,Stealth Command,Low,256,2500.0,266,23.497719011184362,high,high,874,AES-256
+ELF/VLF,Tropical,811,3.2,31.0,1.48,Rocky,No,15.2,16.4,Moderate,No,Stealth Command,Medium,1024,15200.0,301,10.955903810099485,high,high,811,AES-256
+Cable,Coastal,105,23.1,33.6,1.49,Rocky,No,19.7,27.5,High,No,Emergency,Medium,8192,19700.0,237,14.443222154407371,medium,medium,105,AES-256
+Satellite,Coastal,284,23.8,31.5,1.02,Sandy,No,10.4,4.8,High,Yes,Stealth Command,High,1024,10400.0,429,18.358186838264086,medium,low,284,AES-256
+Acoustic,Temperate,377,9.2,37.2,1.73,Ridge,Yes,15.5,25.7,Moderate,No,Data Upload,High,4096,15500.0,90,17.41402976707694,medium,low,377,AES-256
+Acoustic,Temperate,563,10.5,32.2,0.84,Muddy,Yes,10.4,22.1,High,No,Stealth Command,Medium,256,10400.0,206,14.740452155480087,low,medium,563,ChaCha20
+Acoustic,Tropical,599,28.9,30.4,0.11,Trench,No,11.1,10.0,Stable,No,Emergency,Medium,1024,11100.0,64,12.440879362732773,medium,medium,599,AES-256
+ELF/VLF,Tropical,857,-0.5,33.8,1.64,Rocky,No,6.4,10.7,High,No,Stealth Command,Low,512,6400.0,350,7.499622179046584,medium,high,857,ECC-256
+Satellite,Deep Ocean,460,6.3,36.3,1.29,Trench,Yes,8.1,3.8,Stable,Yes,Stealth Command,Low,2048,8100.0,114,6.337132418684223,medium,low,460,ECC-256
+Acoustic,Coastal,988,4.2,32.4,0.19,Muddy,No,17.8,5.4,High,No,Data Upload,High,2048,17800.0,394,28.96353742207996,high,medium,988,AES-256
+Acoustic,Coastal,523,28.5,34.3,0.69,Sandy,Yes,12.5,28.8,Stable,No,Data Upload,Medium,256,12500.0,376,26.178578602389745,high,low,523,Kyber
+ELF/VLF,Coastal,383,24.8,30.7,1.26,Muddy,Yes,5.2,29.4,Stable,No,Stealth Command,High,512,5200.0,58,13.872629761568016,low,medium,383,ChaCha20
+Satellite,Temperate,992,2.9,31.5,1.74,Rocky,No,7.3,9.9,Moderate,Yes,Stealth Command,High,8192,7300.0,393,28.92002212816141,low,medium,992,ChaCha20
+Cable,Coastal,426,27.7,31.8,0.71,Sandy,Yes,16.5,29.3,Stable,No,Routine Message,Medium,1024,16500.0,178,21.91924761060758,high,low,426,Kyber
+Satellite,Arctic,931,4.3,30.3,0.79,Sandy,Yes,5.2,10.7,Moderate,Yes,Emergency,High,256,5200.0,185,17.06302374106606,high,medium,931,AES-256
+ELF/VLF,Deep Ocean,981,18.1,30.0,1.99,Sandy,Yes,16.7,13.3,High,No,Stealth Command,High,256,16700.0,112,17.325641444295123,high,medium,981,AES-256
+ELF/VLF,Arctic,538,25.4,37.0,0.12,Rocky,Yes,9.5,20.7,Stable,No,Stealth Command,High,1024,9500.0,188,7.0821102798814906,medium,high,538,ECC-256
+Satellite,Coastal,733,-0.2,31.5,1.87,Ridge,No,1.9,26.7,Moderate,Yes,Routine Message,Medium,256,1900.0,130,7.292603681462027,medium,medium,733,ECC-256
+Satellite,Arctic,922,18.7,31.9,0.13,Sandy,No,9.4,7.8,Moderate,Yes,Data Upload,Low,1024,9400.0,441,20.061023147527976,high,medium,922,AES-256
+Cable,Temperate,745,5.2,33.5,0.48,Muddy,Yes,6.4,14.4,Stable,No,Routine Message,High,8192,6400.0,212,18.842576308645018,medium,medium,745,AES-256
+Acoustic,Arctic,192,25.7,34.7,0.63,Sandy,Yes,12.5,9.8,High,No,Emergency,High,512,12500.0,468,10.318197375605724,medium,high,192,AES-256
+Cable,Coastal,829,23.5,37.0,1.88,Trench,No,15.0,8.7,Moderate,No,Emergency,Medium,8192,15000.0,338,28.654863572042256,low,low,829,ChaCha20
+Satellite,Tropical,731,16.6,30.6,0.82,Rocky,Yes,14.5,9.3,High,Yes,Data Upload,Low,2048,14500.0,428,24.532401261780063,high,high,731,AES-256
+ELF/VLF,Arctic,203,16.5,32.6,0.21,Ridge,Yes,8.7,20.9,Moderate,No,Routine Message,Medium,512,8700.0,310,7.8366150504362,high,high,203,ECC-256
+ELF/VLF,Tropical,482,10.1,32.9,1.2,Trench,No,3.0,14.8,Stable,No,Emergency,High,8192,3000.0,280,28.273227642182313,medium,low,482,Kyber
+Satellite,Temperate,988,21.2,35.6,0.64,Muddy,No,1.3,6.8,High,Yes,Emergency,High,2048,1300.0,90,29.356205213360255,high,high,988,AES-128
+ELF/VLF,Temperate,509,18.8,37.3,0.99,Rocky,No,7.1,16.1,High,No,Data Upload,High,8192,7100.0,77,29.89828105075823,low,low,509,ChaCha20
+Acoustic,Arctic,509,23.9,35.3,0.9,Ridge,Yes,14.3,27.1,Moderate,No,Emergency,Medium,512,14300.0,184,6.396778866933751,low,high,509,ChaCha20
+Satellite,Temperate,182,19.9,31.9,1.83,Sandy,No,16.4,20.7,Stable,Yes,Data Upload,Low,4096,16400.0,250,23.425888919775222,low,low,182,ChaCha20
+Cable,Arctic,159,9.4,31.8,0.4,Ridge,Yes,18.0,7.3,Moderate,No,Routine Message,High,1024,18000.0,377,18.647894254124722,high,medium,159,AES-256
+ELF/VLF,Coastal,712,-0.8,34.4,1.09,Sandy,No,8.1,13.2,High,No,Stealth Command,High,512,8100.0,317,22.645787096967364,high,high,712,AES-256
+Satellite,Deep Ocean,165,13.9,37.4,0.43,Trench,No,9.8,14.4,High,Yes,Data Upload,Medium,8192,9800.0,467,29.216298599353372,high,high,165,AES-256
+Satellite,Arctic,516,7.7,31.9,1.8,Sandy,No,19.2,5.0,Stable,Yes,Routine Message,Medium,1024,19200.0,82,22.200750254375976,high,high,516,AES-128
+ELF/VLF,Deep Ocean,848,16.4,37.0,0.83,Sandy,No,9.1,21.1,Moderate,No,Routine Message,Low,1024,9100.0,97,25.924096855934344,high,high,848,AES-128
+Satellite,Deep Ocean,63,9.1,31.9,0.33,Rocky,No,1.7,28.8,Stable,Yes,Emergency,High,8192,1700.0,456,26.671717632771035,low,medium,63,ChaCha20
+Satellite,Arctic,771,29.7,37.6,0.94,Trench,Yes,6.5,26.3,Moderate,Yes,Routine Message,High,512,6500.0,111,25.962019094099627,medium,high,771,AES-256
+Cable,Deep Ocean,398,20.7,36.6,0.54,Ridge,Yes,5.3,24.9,High,No,Stealth Command,High,2048,5300.0,265,15.652286876173529,low,medium,398,ChaCha20
+Satellite,Tropical,771,28.8,34.0,1.49,Muddy,Yes,18.2,19.3,Stable,Yes,Routine Message,High,2048,18200.0,342,10.564410439275763,high,medium,771,AES-256
+Acoustic,Temperate,174,23.0,30.6,0.56,Sandy,No,17.9,5.1,High,No,Stealth Command,High,1024,17900.0,148,14.916290048856297,low,medium,174,ChaCha20
+Satellite,Coastal,243,28.8,32.2,0.79,Ridge,Yes,18.5,11.2,Stable,Yes,Routine Message,Medium,2048,18500.0,221,27.297422719419416,high,medium,243,AES-256
+Acoustic,Deep Ocean,964,21.0,35.9,0.46,Trench,No,18.6,26.2,High,No,Routine Message,Medium,4096,18600.0,409,8.665120542300638,high,low,964,ECC-256
+Cable,Tropical,397,16.2,30.9,0.91,Rocky,No,13.3,9.1,Moderate,No,Emergency,Low,512,13300.0,263,17.833154217309822,low,low,397,ChaCha20
+ELF/VLF,Temperate,306,11.5,30.8,0.93,Ridge,Yes,8.6,17.7,Moderate,No,Emergency,Low,512,8600.0,84,10.830701810613196,high,high,306,AES-128
+Cable,Deep Ocean,541,3.3,34.2,1.44,Rocky,Yes,3.4,23.2,High,No,Stealth Command,Medium,4096,3400.0,498,19.532635430669558,medium,low,541,AES-256
+Cable,Arctic,777,14.8,32.6,0.45,Rocky,No,16.1,16.5,Stable,No,Emergency,High,512,16100.000000000002,276,26.578463049725098,high,low,777,Kyber
+ELF/VLF,Temperate,65,25.3,31.4,0.96,Muddy,Yes,1.5,9.7,Stable,No,Stealth Command,Medium,2048,1500.0,150,27.00899921596042,medium,high,65,AES-256
+Cable,Coastal,706,21.2,32.2,0.64,Rocky,Yes,8.1,28.2,Moderate,No,Stealth Command,Low,1024,8100.0,480,10.917129842051969,medium,high,706,AES-256
+Acoustic,Arctic,531,29.3,37.8,0.66,Sandy,No,17.3,26.5,Moderate,No,Stealth Command,High,4096,17300.0,180,27.692342658713656,high,high,531,AES-256
+Satellite,Tropical,119,20.5,31.3,0.39,Ridge,Yes,8.5,3.0,Stable,Yes,Routine Message,High,512,8500.0,306,19.79721847053211,low,low,119,ChaCha20
+Acoustic,Arctic,445,22.4,34.5,1.1,Rocky,No,8.2,24.3,High,No,Stealth Command,Low,512,8200.0,54,13.75545616750784,medium,low,445,AES-256
+Cable,Tropical,287,5.5,36.0,0.34,Rocky,No,13.3,21.2,Stable,No,Routine Message,High,512,13300.0,267,22.704529889579995,low,high,287,ChaCha20
+Satellite,Temperate,563,16.0,36.5,0.67,Ridge,Yes,15.5,28.0,Moderate,Yes,Data Upload,Medium,1024,15500.0,304,17.041674699102884,medium,medium,563,AES-256
+ELF/VLF,Temperate,307,28.5,32.6,1.13,Trench,Yes,7.6,17.6,High,No,Emergency,High,512,7600.0,447,14.449689753056361,high,high,307,AES-256
+Acoustic,Temperate,65,19.6,30.6,0.59,Rocky,No,13.4,22.5,High,No,Stealth Command,Medium,8192,13400.0,408,22.627109107416498,high,medium,65,AES-256
+Acoustic,Arctic,639,11.7,33.5,1.74,Ridge,Yes,17.1,26.2,High,No,Data Upload,Low,512,17100.0,332,11.2181038607572,medium,medium,639,AES-256
+Cable,Coastal,861,29.3,37.1,1.27,Trench,Yes,16.6,11.5,Stable,No,Emergency,High,4096,16600.0,442,13.256313225477463,high,high,861,AES-256
+Acoustic,Tropical,172,18.0,34.5,1.32,Rocky,No,11.8,7.3,Stable,No,Emergency,Medium,512,11800.0,256,15.861296112206784,medium,high,172,AES-256
+ELF/VLF,Coastal,117,20.3,33.7,0.91,Muddy,Yes,18.6,12.4,High,No,Stealth Command,Medium,1024,18600.0,64,11.34205434682847,high,high,117,AES-128
+Satellite,Tropical,787,13.9,34.4,0.61,Muddy,Yes,9.6,2.2,Stable,Yes,Routine Message,High,8192,9600.0,395,15.130052169535428,low,low,787,ChaCha20
+Cable,Temperate,842,26.8,34.2,1.19,Muddy,Yes,19.1,21.5,Moderate,No,Data Upload,Medium,1024,19100.0,91,19.286825630125264,high,medium,842,AES-256
+Acoustic,Temperate,132,3.7,35.3,1.04,Ridge,No,6.6,25.9,Stable,No,Emergency,Low,1024,6600.0,429,23.524346522766706,low,low,132,ChaCha20
+ELF/VLF,Arctic,227,6.0,34.6,2.0,Muddy,No,17.7,24.0,High,No,Routine Message,Medium,4096,17700.0,228,24.17987132771429,high,low,227,Kyber
+ELF/VLF,Arctic,543,25.9,32.7,1.78,Trench,No,13.3,13.1,High,No,Emergency,Low,512,13300.0,112,25.569758796917327,low,high,543,ChaCha20
+Acoustic,Tropical,578,10.4,37.5,0.91,Rocky,Yes,16.2,25.2,Stable,No,Data Upload,High,1024,16200.0,401,23.60529142358245,high,low,578,Kyber
+Satellite,Deep Ocean,528,0.4,31.5,0.93,Trench,Yes,11.7,4.4,Stable,Yes,Routine Message,Medium,1024,11700.0,280,22.025985677422725,low,high,528,ChaCha20
+Acoustic,Arctic,566,28.4,34.2,0.19,Sandy,Yes,4.9,9.2,High,No,Emergency,Medium,8192,4900.0,290,10.937661782311748,medium,medium,566,AES-256
+Cable,Temperate,796,8.7,30.9,0.83,Sandy,Yes,3.6,27.4,Moderate,No,Emergency,Low,1024,3600.0,101,15.00557232180062,medium,high,796,AES-256
+Acoustic,Arctic,219,22.2,34.4,0.44,Muddy,Yes,8.7,2.7,Stable,No,Emergency,Medium,2048,8700.0,145,16.942872272005694,low,low,219,ChaCha20
+ELF/VLF,Arctic,230,27.4,32.1,0.91,Trench,Yes,9.9,23.7,High,No,Data Upload,High,1024,9900.0,437,7.072283042333856,high,low,230,ECC-256
+Acoustic,Tropical,532,23.0,34.3,0.98,Sandy,No,4.1,16.2,High,No,Routine Message,Medium,256,4100.0,271,18.20925303243023,low,high,532,ChaCha20
+Cable,Arctic,196,17.3,31.9,1.49,Ridge,Yes,4.8,27.5,Moderate,No,Routine Message,High,512,4800.0,456,15.9083957901639,high,high,196,AES-256
+Satellite,Coastal,897,27.4,32.8,0.24,Ridge,Yes,11.9,20.8,Moderate,Yes,Stealth Command,High,4096,11900.0,280,25.052731225668353,medium,low,897,AES-256
+Satellite,Coastal,295,0.8,31.3,1.21,Muddy,Yes,1.7,16.0,High,Yes,Routine Message,Medium,512,1700.0,286,29.44751671885677,high,medium,295,AES-256
+Satellite,Coastal,180,26.0,37.5,0.45,Trench,Yes,5.3,15.6,Stable,Yes,Data Upload,Low,2048,5300.0,192,18.900125966064614,medium,medium,180,AES-256
+Satellite,Coastal,520,1.5,36.4,1.63,Muddy,Yes,10.2,19.5,High,Yes,Data Upload,Low,8192,10200.0,220,13.067159706939592,high,high,520,AES-256
+Acoustic,Tropical,586,11.6,34.4,1.87,Trench,No,11.5,16.7,High,No,Stealth Command,Medium,4096,11500.0,78,6.0850195824543185,high,medium,586,ECC-256
+Satellite,Tropical,654,11.1,35.0,0.39,Rocky,Yes,6.7,23.7,High,Yes,Stealth Command,High,4096,6700.0,85,28.1160832555899,high,low,654,Kyber
+Satellite,Tropical,702,14.3,32.1,0.36,Muddy,Yes,6.5,27.8,Moderate,Yes,Emergency,Medium,512,6500.0,62,27.977892881966486,low,high,702,ChaCha20
+ELF/VLF,Tropical,796,17.4,32.4,1.83,Rocky,Yes,15.7,17.0,Moderate,No,Data Upload,Low,4096,15700.0,209,11.324754199731029,low,low,796,ChaCha20
+Cable,Deep Ocean,508,15.9,36.7,0.88,Sandy,Yes,18.0,21.8,High,No,Routine Message,Medium,8192,18000.0,376,22.38527807766619,medium,low,508,AES-256
+ELF/VLF,Tropical,309,11.3,37.8,1.48,Sandy,No,16.9,1.7,Moderate,No,Data Upload,High,4096,16900.0,236,6.885863677244232,medium,medium,309,ECC-256
+Cable,Coastal,476,11.4,37.8,1.88,Rocky,No,17.3,9.8,High,No,Stealth Command,High,2048,17300.0,292,9.155385797731324,low,high,476,ChaCha20
+Satellite,Deep Ocean,606,7.8,30.3,0.81,Sandy,No,6.8,14.1,High,Yes,Data Upload,Low,8192,6800.0,135,10.420227664662281,medium,high,606,AES-256
+Satellite,Temperate,983,-0.3,36.5,1.3,Rocky,Yes,4.4,2.0,High,Yes,Data Upload,Medium,4096,4400.0,333,12.362348670985746,low,medium,983,ChaCha20
+Acoustic,Tropical,743,16.9,34.4,0.29,Trench,No,17.9,9.6,High,No,Emergency,High,8192,17900.0,115,29.895784375734266,high,low,743,Kyber
+ELF/VLF,Coastal,435,-0.3,32.9,1.62,Sandy,Yes,9.1,8.7,Stable,No,Routine Message,Low,4096,9100.0,219,22.42312639659537,medium,low,435,Kyber
+ELF/VLF,Deep Ocean,326,-1.7,35.9,0.41,Muddy,No,5.5,17.6,High,No,Routine Message,Medium,512,5500.0,94,14.605045784480499,medium,low,326,AES-256
+Cable,Tropical,750,6.5,31.2,0.83,Rocky,No,13.1,24.3,Stable,No,Emergency,Low,4096,13100.0,111,23.42751764607548,low,low,750,ChaCha20
+Satellite,Temperate,322,24.7,32.5,1.0,Muddy,Yes,11.2,2.4,Moderate,Yes,Stealth Command,Medium,2048,11200.0,490,27.881358541727657,medium,high,322,AES-256
+Acoustic,Arctic,878,9.7,35.3,0.68,Rocky,Yes,2.5,16.5,Moderate,No,Emergency,Medium,1024,2500.0,183,28.967560185196156,medium,high,878,AES-256
+ELF/VLF,Coastal,998,29.2,36.7,1.79,Sandy,Yes,17.1,6.0,Moderate,No,Data Upload,High,2048,17100.0,333,6.446597443942685,high,medium,998,ECC-256
+Acoustic,Deep Ocean,124,13.0,31.3,0.5,Ridge,No,6.0,27.9,Moderate,No,Emergency,Low,8192,6000.0,77,14.863044965203246,medium,medium,124,AES-256
+Satellite,Tropical,171,20.1,35.7,1.29,Trench,No,15.7,19.8,High,Yes,Stealth Command,Medium,1024,15700.0,157,7.668901648397109,high,high,171,ECC-256
+Acoustic,Coastal,549,1.5,33.1,1.82,Ridge,No,19.5,10.7,Stable,No,Emergency,High,8192,19500.0,93,13.39150161992408,low,high,549,ChaCha20
+Acoustic,Arctic,990,28.7,32.4,0.96,Sandy,No,2.8,28.6,High,No,Emergency,Low,4096,2800.0,389,9.241997597389139,medium,low,990,ECC-256
+Cable,Coastal,936,14.8,31.1,0.67,Sandy,No,2.2,19.7,High,No,Routine Message,Low,8192,2200.0,335,21.171209041718097,high,low,936,Kyber
+Satellite,Deep Ocean,361,23.2,36.4,0.33,Ridge,No,17.8,21.3,Stable,Yes,Emergency,Medium,512,17800.0,495,14.706709599746805,low,medium,361,ChaCha20
+ELF/VLF,Arctic,865,1.2,36.2,1.29,Ridge,Yes,10.9,18.2,Stable,No,Routine Message,Low,256,10900.0,380,10.734868642623741,medium,high,865,AES-256
+Cable,Temperate,416,5.4,31.2,1.53,Rocky,Yes,3.9,21.2,Moderate,No,Emergency,High,512,3900.0,177,11.648448124105974,low,medium,416,ChaCha20
+Satellite,Deep Ocean,770,17.9,34.6,1.13,Muddy,No,2.6,24.2,Moderate,Yes,Stealth Command,Low,8192,2600.0,397,14.008627380131706,medium,high,770,AES-256
+Acoustic,Deep Ocean,512,25.5,35.6,0.44,Muddy,No,15.7,11.6,High,No,Stealth Command,Low,1024,15700.0,280,11.498746571356566,low,low,512,ChaCha20
+ELF/VLF,Temperate,194,1.0,35.4,0.12,Rocky,No,15.2,7.2,Moderate,No,Routine Message,Medium,1024,15200.0,239,16.331021170720774,low,medium,194,ChaCha20
+Acoustic,Deep Ocean,628,3.5,30.7,1.25,Muddy,No,6.6,15.6,Stable,No,Routine Message,High,256,6600.0,274,5.807898777741261,high,medium,628,ECC-256
+Cable,Arctic,276,12.1,30.6,1.96,Trench,No,13.2,2.1,High,No,Routine Message,Low,4096,13200.0,434,11.994087679223643,low,high,276,ChaCha20
+Cable,Deep Ocean,618,0.0,36.5,1.16,Muddy,Yes,3.7,8.6,Moderate,No,Stealth Command,High,256,3700.0,426,15.280168021804656,medium,low,618,AES-256
+Satellite,Tropical,528,0.6,35.5,0.99,Ridge,No,17.5,23.6,Moderate,Yes,Emergency,Low,512,17500.0,332,20.069547050582464,medium,medium,528,AES-256
+ELF/VLF,Coastal,317,19.5,35.8,0.75,Ridge,No,3.8,3.0,High,No,Data Upload,Low,1024,3800.0,495,11.773941062878247,high,low,317,AES-256
+ELF/VLF,Arctic,774,11.0,34.3,1.29,Sandy,Yes,17.0,5.6,High,No,Data Upload,High,8192,17000.0,170,8.329628130593743,medium,medium,774,ECC-256
+Cable,Tropical,124,23.2,37.1,0.84,Ridge,Yes,8.8,2.2,High,No,Stealth Command,Medium,256,8800.0,165,6.905009489979079,medium,low,124,ECC-256
+Satellite,Deep Ocean,466,1.8,36.3,1.17,Ridge,Yes,6.7,29.0,Moderate,Yes,Emergency,Low,256,6700.0,282,28.513295678384587,medium,high,466,AES-256
+Cable,Deep Ocean,264,20.2,33.1,0.87,Rocky,Yes,2.0,3.3,High,No,Emergency,High,512,2000.0,308,15.41597644346198,low,medium,264,ChaCha20
+Cable,Tropical,556,23.6,37.9,0.8,Ridge,No,9.7,19.1,High,No,Stealth Command,Medium,4096,9700.0,408,19.529065529520658,low,medium,556,ChaCha20
+Acoustic,Deep Ocean,118,17.4,34.2,0.99,Sandy,No,6.9,4.5,Moderate,No,Data Upload,High,2048,6900.0,247,27.979413795888988,medium,low,118,Kyber
+ELF/VLF,Deep Ocean,787,19.9,35.1,1.76,Muddy,Yes,11.7,5.7,Stable,No,Emergency,High,8192,11700.0,460,7.068710500882654,high,low,787,ECC-256
+Satellite,Tropical,988,17.5,34.5,1.74,Sandy,Yes,9.0,5.3,High,Yes,Stealth Command,Medium,8192,9000.0,186,26.91653714814482,low,medium,988,ChaCha20
+Acoustic,Arctic,587,14.3,30.0,0.77,Muddy,No,15.5,23.3,Stable,No,Data Upload,High,4096,15500.0,367,18.78969681360175,high,high,587,AES-256
+Satellite,Tropical,86,23.3,32.8,0.17,Trench,No,11.1,8.4,Moderate,Yes,Stealth Command,Medium,2048,11100.0,214,9.120856528425023,medium,low,86,ECC-256
+ELF/VLF,Temperate,630,26.6,37.3,0.47,Sandy,No,15.0,20.8,Stable,No,Data Upload,Low,256,15000.0,274,15.281377914634227,medium,low,630,AES-256
+Acoustic,Temperate,902,1.3,37.5,1.82,Ridge,Yes,15.5,2.7,Stable,No,Data Upload,High,4096,15500.0,356,24.440057093380638,low,low,902,ChaCha20
+Acoustic,Deep Ocean,401,29.3,35.7,1.3,Rocky,Yes,1.6,10.8,Stable,No,Routine Message,Medium,2048,1600.0,283,17.009252046658865,medium,medium,401,AES-256
+Acoustic,Tropical,254,14.2,36.0,1.75,Trench,Yes,16.3,6.3,High,No,Emergency,Medium,2048,16300.0,221,29.63215126663761,low,medium,254,ChaCha20
+Acoustic,Coastal,223,13.1,35.5,1.74,Muddy,Yes,17.7,10.8,Stable,No,Stealth Command,Low,1024,17700.0,201,14.418474248448518,medium,medium,223,AES-256
+Satellite,Arctic,623,9.5,36.6,1.52,Rocky,No,12.6,5.7,Stable,Yes,Data Upload,High,2048,12600.0,364,23.7394574994018,medium,medium,623,AES-256
+Cable,Deep Ocean,959,23.2,35.7,1.32,Ridge,No,8.0,11.5,Moderate,No,Emergency,Low,1024,8000.0,423,14.824736224471478,low,high,959,ChaCha20
+ELF/VLF,Tropical,604,10.2,31.8,1.13,Rocky,No,7.7,6.2,Moderate,No,Routine Message,Low,8192,7700.0,209,25.72910551766286,low,high,604,ChaCha20
+Satellite,Tropical,653,-0.1,32.3,1.02,Ridge,No,11.6,19.0,Stable,Yes,Routine Message,Medium,4096,11600.0,145,19.22703672914369,low,medium,653,ChaCha20
+Cable,Arctic,124,13.3,37.1,1.97,Ridge,No,11.8,12.3,High,No,Routine Message,High,4096,11800.0,282,6.5877957397500335,medium,high,124,ECC-256
+ELF/VLF,Coastal,377,17.0,35.5,0.13,Sandy,Yes,15.2,15.6,High,No,Emergency,Medium,2048,15200.0,229,5.920546690899784,medium,low,377,ECC-256
+Acoustic,Temperate,145,-1.5,30.9,1.26,Rocky,Yes,5.1,19.2,Moderate,No,Data Upload,High,8192,5100.0,162,8.34630297001583,high,low,145,ECC-256
+ELF/VLF,Coastal,509,7.0,31.8,1.87,Trench,Yes,9.1,5.9,Moderate,No,Stealth Command,Medium,256,9100.0,367,5.341799120674932,low,low,509,ChaCha20
+Cable,Deep Ocean,718,15.2,31.9,1.81,Ridge,Yes,13.5,23.9,Moderate,No,Routine Message,Low,4096,13500.0,491,6.883976508811558,medium,medium,718,ECC-256
+Satellite,Tropical,317,21.9,35.8,0.42,Sandy,Yes,12.5,15.9,Moderate,Yes,Stealth Command,Medium,1024,12500.0,101,22.2928599292228,medium,low,317,Kyber
+ELF/VLF,Coastal,628,19.8,35.4,0.85,Sandy,No,7.3,13.6,High,No,Stealth Command,High,4096,7300.0,317,18.35865687573658,low,high,628,ChaCha20
+Satellite,Coastal,709,27.2,32.0,0.77,Sandy,Yes,3.1,14.7,Moderate,Yes,Emergency,High,256,3100.0,344,23.747768736749297,high,medium,709,AES-256
+Satellite,Temperate,798,23.8,34.1,1.11,Trench,No,14.2,27.6,High,Yes,Routine Message,Medium,1024,14200.0,435,27.82914380644107,low,high,798,ChaCha20
+Satellite,Tropical,531,-0.5,37.2,0.44,Rocky,No,2.2,11.1,High,Yes,Emergency,Low,256,2200.0,436,19.628738308136796,high,low,531,AES-256
+Cable,Temperate,417,19.3,33.4,0.71,Ridge,Yes,6.1,29.0,Moderate,No,Stealth Command,Medium,4096,6100.0,162,23.153021101796202,medium,low,417,Kyber
+Satellite,Coastal,805,1.7,31.5,0.14,Trench,Yes,3.5,16.8,Stable,Yes,Stealth Command,Low,256,3500.0,150,23.927030051061397,high,low,805,Kyber
+Acoustic,Deep Ocean,185,16.9,33.1,1.01,Sandy,No,2.0,20.7,High,No,Routine Message,High,512,2000.0,162,14.44626373189466,medium,medium,185,AES-256
+ELF/VLF,Tropical,450,22.4,34.7,0.4,Sandy,No,19.5,10.1,High,No,Routine Message,Low,8192,19500.0,489,11.027120808240795,low,high,450,ChaCha20
+ELF/VLF,Tropical,310,0.9,32.1,0.47,Trench,Yes,2.9,20.1,Stable,No,Stealth Command,Medium,8192,2900.0,130,10.126133212663124,low,medium,310,ChaCha20
+Satellite,Tropical,113,1.3,30.5,0.74,Trench,Yes,10.5,25.4,Stable,Yes,Data Upload,Low,256,10500.0,236,11.286060987794961,low,medium,113,ChaCha20
+Cable,Arctic,328,5.3,36.6,1.16,Rocky,No,10.9,14.9,High,No,Routine Message,High,1024,10900.0,162,11.868294925647719,high,low,328,AES-256
+Satellite,Tropical,406,-2.0,33.2,0.23,Muddy,No,7.7,5.9,Moderate,Yes,Stealth Command,Medium,1024,7700.0,51,10.18069122520141,medium,medium,406,AES-256
+ELF/VLF,Tropical,981,10.5,33.6,1.4,Trench,No,3.0,5.4,Moderate,No,Emergency,Medium,4096,3000.0,179,26.955516686979806,low,medium,981,ChaCha20
+ELF/VLF,Coastal,777,28.5,36.8,1.16,Trench,Yes,10.7,8.5,High,No,Emergency,Medium,256,10700.0,269,23.924978304305718,low,low,777,ChaCha20
+Cable,Arctic,152,6.4,32.9,1.5,Ridge,No,3.3,11.9,Moderate,No,Emergency,Low,8192,3300.0,103,6.172411694780498,medium,medium,152,ECC-256
+Satellite,Coastal,692,10.7,32.9,1.07,Trench,No,14.6,15.0,Stable,Yes,Emergency,High,1024,14600.0,392,11.716812050632683,low,low,692,ChaCha20
+Cable,Coastal,616,14.3,30.2,0.67,Muddy,Yes,3.6,4.2,Stable,No,Stealth Command,Medium,4096,3600.0,273,5.5546185507575405,medium,low,616,ECC-256
+Cable,Coastal,171,20.1,31.3,0.61,Rocky,Yes,16.1,24.7,Moderate,No,Data Upload,Low,4096,16100.000000000002,274,17.454129666147324,medium,low,171,AES-256
+ELF/VLF,Tropical,314,2.5,35.2,1.74,Trench,Yes,6.4,8.1,Moderate,No,Emergency,Medium,512,6400.0,434,16.905267419725355,medium,low,314,AES-256
+Cable,Deep Ocean,334,10.4,35.2,0.53,Trench,Yes,10.8,17.9,High,No,Routine Message,Low,2048,10800.0,452,25.78428725156253,medium,medium,334,AES-256
+Acoustic,Coastal,929,2.3,33.4,0.3,Sandy,Yes,13.3,4.2,Stable,No,Emergency,Medium,512,13300.0,175,12.694430994276235,medium,low,929,AES-256
+Cable,Temperate,414,12.9,31.8,0.43,Muddy,Yes,7.6,5.1,Moderate,No,Stealth Command,High,1024,7600.0,179,25.409643380326557,high,low,414,Kyber
+Satellite,Tropical,477,10.8,31.2,0.82,Sandy,Yes,13.5,11.5,Moderate,Yes,Data Upload,Low,2048,13500.0,102,29.199344135995577,low,medium,477,ChaCha20
+Satellite,Temperate,634,20.6,31.5,0.75,Ridge,Yes,19.7,28.3,Moderate,Yes,Data Upload,Low,2048,19700.0,221,7.210205584141164,high,medium,634,ECC-256
+Cable,Tropical,482,29.2,37.0,1.92,Rocky,Yes,7.2,8.6,Stable,No,Routine Message,High,2048,7200.0,267,24.795445986740823,low,high,482,ChaCha20
+Cable,Coastal,331,8.8,35.5,1.22,Muddy,No,13.2,1.3,High,No,Stealth Command,High,2048,13200.0,209,19.748897428440902,high,medium,331,AES-256
+Satellite,Temperate,627,17.6,33.8,0.17,Ridge,Yes,6.6,22.8,Moderate,Yes,Emergency,Low,2048,6600.0,247,17.001149175461876,medium,medium,627,AES-256
+Acoustic,Tropical,467,28.8,31.2,0.65,Sandy,Yes,4.9,7.2,Stable,No,Emergency,Medium,512,4900.0,465,15.513394466626877,low,high,467,ChaCha20
+Cable,Deep Ocean,646,2.6,30.2,1.61,Trench,Yes,2.3,15.6,Moderate,No,Data Upload,Medium,1024,2300.0,296,24.61670659860774,low,medium,646,ChaCha20
+ELF/VLF,Coastal,916,20.6,30.9,1.03,Muddy,Yes,18.3,15.4,Moderate,No,Routine Message,Medium,2048,18300.0,373,20.98403392435606,high,medium,916,AES-256
+ELF/VLF,Deep Ocean,582,17.9,34.9,0.33,Ridge,No,11.4,7.2,Moderate,No,Data Upload,Medium,1024,11400.0,488,25.126116687984048,high,medium,582,AES-256
+ELF/VLF,Temperate,518,10.6,31.9,1.48,Ridge,No,14.2,26.8,High,No,Data Upload,Low,2048,14200.0,252,27.578776466915656,low,medium,518,ChaCha20
+Cable,Deep Ocean,340,24.5,35.1,1.28,Sandy,Yes,9.6,2.4,High,No,Emergency,Medium,8192,9600.0,233,20.4315928024323,high,high,340,AES-256
+Satellite,Temperate,298,13.8,35.8,1.16,Muddy,Yes,6.1,11.7,Moderate,Yes,Data Upload,Medium,1024,6100.0,172,29.511568127309445,high,medium,298,AES-256
+Cable,Temperate,67,2.9,31.8,1.54,Sandy,No,13.6,13.7,Moderate,No,Routine Message,High,4096,13600.0,450,20.20219623854713,high,medium,67,AES-256
+Acoustic,Temperate,297,8.7,31.9,1.64,Trench,No,1.3,4.1,Stable,No,Emergency,Low,1024,1300.0,304,20.916108040557063,medium,high,297,AES-256
+Satellite,Temperate,837,16.9,38.0,1.23,Muddy,No,14.7,3.1,Stable,Yes,Data Upload,High,1024,14700.0,343,18.87039021355564,medium,low,837,AES-256
+Satellite,Arctic,514,7.3,37.6,0.7,Muddy,No,6.3,8.0,Moderate,Yes,Stealth Command,Low,1024,6300.0,329,7.275052276283257,high,high,514,ECC-256
+Cable,Temperate,444,28.1,31.3,0.44,Rocky,Yes,6.2,21.0,Stable,No,Routine Message,Medium,1024,6200.0,374,23.159925816255708,high,low,444,Kyber
+Acoustic,Arctic,394,12.1,33.1,1.41,Rocky,Yes,8.8,30.0,Stable,No,Stealth Command,Medium,512,8800.0,421,18.68615767247779,medium,high,394,AES-256
+Cable,Arctic,135,20.1,36.3,1.88,Muddy,No,17.2,9.2,Stable,No,Data Upload,Low,512,17200.0,147,16.272761185402608,medium,high,135,AES-256
+Satellite,Tropical,477,12.0,37.0,1.3,Muddy,Yes,9.5,7.4,Stable,Yes,Data Upload,Medium,4096,9500.0,247,27.761781960081827,low,medium,477,ChaCha20
+Cable,Arctic,214,24.7,32.3,2.0,Rocky,No,18.5,20.0,Stable,No,Emergency,Medium,512,18500.0,444,12.448986288548761,low,low,214,ChaCha20
+Cable,Temperate,640,8.9,35.4,1.05,Muddy,Yes,15.2,10.6,Stable,No,Stealth Command,Low,8192,15200.0,289,18.09005690037528,medium,medium,640,AES-256
+Cable,Tropical,600,1.6,31.6,0.58,Ridge,No,17.1,25.7,Stable,No,Data Upload,High,256,17100.0,193,22.441046787336585,high,low,600,Kyber
+ELF/VLF,Coastal,550,7.5,36.5,1.41,Muddy,No,11.4,10.6,High,No,Emergency,High,4096,11400.0,146,24.911794391846932,high,high,550,AES-256
+Acoustic,Tropical,258,20.2,36.3,0.28,Ridge,No,8.9,28.9,High,No,Routine Message,Medium,2048,8900.0,250,16.48367019865431,high,high,258,AES-256
+ELF/VLF,Deep Ocean,352,15.0,35.2,1.02,Sandy,Yes,8.1,12.6,Moderate,No,Data Upload,High,512,8100.0,173,26.05228537546774,high,low,352,Kyber
+Satellite,Tropical,129,27.3,34.1,0.33,Muddy,No,7.3,24.7,Moderate,Yes,Data Upload,Medium,4096,7300.0,236,24.222943532884937,low,medium,129,ChaCha20
+Satellite,Tropical,949,27.6,32.9,1.0,Rocky,Yes,19.0,27.0,High,Yes,Routine Message,High,256,19000.0,375,6.6558994462966465,medium,medium,949,ECC-256
+ELF/VLF,Temperate,893,-1.1,36.8,0.33,Muddy,No,12.0,22.9,Moderate,No,Routine Message,Low,256,12000.0,398,6.146531660115824,high,medium,893,ECC-256
+Cable,Coastal,729,15.4,37.5,1.86,Sandy,No,9.4,13.9,Moderate,No,Stealth Command,Medium,2048,9400.0,308,20.520142110552282,low,medium,729,ChaCha20
+Cable,Arctic,178,14.9,36.7,1.59,Ridge,Yes,14.7,26.3,Moderate,No,Stealth Command,Medium,1024,14700.0,197,13.685335205635356,high,high,178,AES-256
+Acoustic,Coastal,733,10.2,32.1,1.51,Sandy,Yes,3.8,28.6,Moderate,No,Data Upload,High,1024,3800.0,301,10.228269776962854,medium,high,733,AES-256
+Satellite,Coastal,224,9.6,33.2,0.45,Sandy,Yes,3.1,28.4,Stable,Yes,Emergency,High,4096,3100.0,492,19.49124836179346,low,high,224,ChaCha20
+Satellite,Arctic,674,5.7,37.0,0.88,Trench,No,15.6,17.7,Moderate,Yes,Routine Message,High,1024,15600.0,469,13.539080261413625,medium,high,674,AES-256
+Acoustic,Arctic,553,1.4,34.1,0.46,Sandy,Yes,14.6,23.7,Stable,No,Data Upload,Low,8192,14600.0,452,18.43158541785175,medium,high,553,AES-256
+Cable,Tropical,314,27.1,35.0,0.85,Ridge,No,18.9,8.0,Stable,No,Data Upload,High,2048,18900.0,395,16.5029789745893,low,medium,314,ChaCha20
+Satellite,Temperate,325,9.1,33.1,1.77,Ridge,No,15.6,1.3,Stable,Yes,Data Upload,Low,512,15600.0,196,19.619152648728843,low,medium,325,ChaCha20
+Cable,Tropical,441,1.7,30.4,0.25,Trench,No,14.8,19.2,High,No,Routine Message,Low,2048,14800.0,197,15.007512222757034,low,medium,441,ChaCha20
+Cable,Tropical,402,6.2,34.1,1.12,Trench,No,14.6,28.0,High,No,Stealth Command,Medium,1024,14600.0,401,22.441689342423295,low,medium,402,ChaCha20
+Satellite,Coastal,426,0.9,35.4,1.74,Sandy,Yes,7.6,18.5,Stable,Yes,Stealth Command,High,2048,7600.0,248,9.501681808732464,low,high,426,ChaCha20
+ELF/VLF,Arctic,658,17.6,32.7,0.92,Sandy,No,9.0,16.4,High,No,Stealth Command,Medium,2048,9000.0,357,22.412536655676973,low,high,658,ChaCha20
+Acoustic,Tropical,989,27.7,33.9,0.92,Sandy,Yes,11.6,28.6,Stable,No,Stealth Command,Low,8192,11600.0,466,15.291530358938203,low,high,989,ChaCha20
+Acoustic,Deep Ocean,167,22.6,33.0,0.71,Trench,No,5.8,1.9,Moderate,No,Data Upload,High,256,5800.0,473,26.85794012136043,high,low,167,Kyber
+ELF/VLF,Coastal,597,11.2,33.8,1.05,Trench,Yes,15.0,20.3,High,No,Stealth Command,Low,4096,15000.0,177,17.880901371605272,medium,medium,597,AES-256
+ELF/VLF,Coastal,424,19.0,37.0,0.76,Rocky,Yes,19.1,24.5,Moderate,No,Stealth Command,High,512,19100.0,88,29.327758731752606,low,medium,424,ChaCha20
+Acoustic,Tropical,185,24.4,32.4,1.95,Muddy,Yes,15.9,7.7,Moderate,No,Stealth Command,Medium,4096,15900.0,387,20.048384888524005,high,high,185,AES-256
+Cable,Tropical,768,29.5,31.8,0.9,Rocky,No,9.6,20.0,High,No,Stealth Command,Low,512,9600.0,409,10.596226647658014,high,medium,768,AES-256
+ELF/VLF,Temperate,340,27.4,32.1,0.26,Sandy,No,8.0,5.7,Moderate,No,Data Upload,Medium,8192,8000.0,178,25.544765921111228,high,medium,340,AES-256
+Acoustic,Tropical,374,7.7,30.8,1.29,Sandy,No,5.7,15.2,Stable,No,Stealth Command,Medium,4096,5700.0,316,13.627065695559669,medium,high,374,AES-256
+Acoustic,Deep Ocean,292,11.0,33.2,1.78,Sandy,Yes,2.5,5.4,Stable,No,Data Upload,Medium,2048,2500.0,490,13.690480362067088,low,low,292,ChaCha20
+ELF/VLF,Tropical,530,17.9,30.5,1.08,Ridge,No,8.0,26.6,High,No,Emergency,Medium,1024,8000.0,483,5.7951170371291285,high,low,530,ECC-256
+Satellite,Temperate,386,14.5,33.3,1.33,Sandy,Yes,6.1,27.7,Stable,Yes,Stealth Command,Medium,1024,6100.0,200,18.717882730185217,medium,low,386,AES-256
+Satellite,Deep Ocean,852,2.5,36.2,0.46,Trench,No,7.0,1.5,Stable,Yes,Data Upload,High,512,7000.0,464,18.360587593313078,medium,high,852,AES-256
+Acoustic,Coastal,263,26.0,34.9,1.94,Trench,No,17.8,23.0,Moderate,No,Data Upload,Medium,512,17800.0,347,13.899787106799653,medium,medium,263,AES-256
+Cable,Arctic,699,24.1,31.3,0.51,Rocky,No,10.4,16.7,Moderate,No,Data Upload,Low,2048,10400.0,148,27.355431572398142,high,high,699,AES-256
+Satellite,Temperate,109,23.7,35.8,0.79,Muddy,Yes,2.0,29.7,Moderate,Yes,Data Upload,Low,512,2000.0,312,8.218709957491097,low,high,109,ChaCha20
+Acoustic,Temperate,937,12.7,32.6,0.31,Muddy,Yes,12.9,5.7,Stable,No,Routine Message,Medium,4096,12900.0,301,13.252487832753886,high,medium,937,AES-256
+Cable,Deep Ocean,676,16.2,30.0,0.19,Sandy,No,9.5,4.9,High,No,Data Upload,Low,1024,9500.0,193,13.039569117000726,high,low,676,AES-256
+Acoustic,Tropical,829,-1.3,33.9,0.58,Trench,Yes,5.8,13.8,Moderate,No,Routine Message,Medium,2048,5800.0,395,7.307264655718653,low,low,829,ChaCha20
+ELF/VLF,Tropical,241,9.1,37.8,1.66,Sandy,Yes,18.3,15.5,High,No,Data Upload,Medium,2048,18300.0,161,17.028634851407332,low,high,241,ChaCha20
+ELF/VLF,Tropical,693,2.3,37.5,0.77,Sandy,No,2.3,9.0,High,No,Stealth Command,Low,2048,2300.0,109,22.194617927402074,low,low,693,ChaCha20
+Satellite,Coastal,245,25.3,33.3,1.72,Muddy,Yes,19.9,1.3,Stable,Yes,Data Upload,Medium,512,19900.0,418,17.79142533868153,medium,high,245,AES-256
+Satellite,Tropical,772,5.1,37.1,1.32,Rocky,Yes,13.9,26.1,Moderate,Yes,Routine Message,Medium,256,13900.0,51,8.924442067904844,low,high,772,ChaCha20
+Cable,Coastal,320,10.9,31.6,0.47,Muddy,Yes,18.8,2.7,Moderate,No,Emergency,High,256,18800.0,434,14.432149131051816,high,medium,320,AES-256
+Acoustic,Temperate,829,10.3,35.2,1.7,Ridge,No,18.7,28.8,Moderate,No,Data Upload,Low,1024,18700.0,353,5.064875609591164,low,medium,829,ChaCha20
+Cable,Coastal,457,20.8,33.3,1.81,Sandy,Yes,16.5,2.4,Stable,No,Data Upload,High,8192,16500.0,303,26.707527675889672,high,medium,457,AES-256
+Satellite,Temperate,729,24.9,34.4,1.38,Trench,No,15.2,9.7,Stable,Yes,Data Upload,Low,1024,15200.0,189,7.112925192017048,medium,high,729,ECC-256
+Satellite,Temperate,901,1.3,32.5,1.52,Rocky,Yes,7.7,7.3,Stable,Yes,Data Upload,Medium,512,7700.0,86,19.931952056385764,high,medium,901,AES-256
+Acoustic,Arctic,277,0.4,36.6,0.71,Muddy,No,13.5,7.3,Stable,No,Routine Message,High,256,13500.0,209,29.65642489667038,high,low,277,Kyber
+Satellite,Coastal,710,23.4,33.6,0.94,Muddy,No,6.8,9.6,Stable,Yes,Data Upload,Low,2048,6800.0,58,18.414766149683313,low,low,710,ChaCha20
+Acoustic,Coastal,631,29.5,31.6,1.63,Sandy,Yes,7.0,23.4,High,No,Routine Message,High,2048,7000.0,282,28.10104397768583,low,high,631,ChaCha20
+Acoustic,Arctic,165,11.4,36.2,1.92,Ridge,No,1.1,18.3,Stable,No,Emergency,Low,8192,1100.0,148,10.902913327935108,high,high,165,AES-256
+ELF/VLF,Coastal,209,4.6,36.0,1.18,Sandy,Yes,13.4,4.9,Moderate,No,Stealth Command,Medium,2048,13400.0,196,23.99888522343964,low,medium,209,ChaCha20
+Satellite,Tropical,439,11.0,38.0,1.3,Sandy,No,7.8,2.0,High,Yes,Routine Message,Low,512,7800.0,353,18.28164384933835,medium,high,439,AES-256
+Cable,Tropical,127,-1.0,30.6,1.45,Sandy,No,17.5,5.3,High,No,Emergency,Medium,512,17500.0,257,23.01290153478662,medium,high,127,AES-256
+ELF/VLF,Coastal,252,22.1,34.3,0.49,Rocky,Yes,15.0,3.3,High,No,Routine Message,Medium,2048,15000.0,180,6.558534062781036,low,low,252,ChaCha20
+Satellite,Deep Ocean,930,24.4,33.9,0.97,Ridge,Yes,4.6,22.6,Stable,Yes,Routine Message,Medium,1024,4600.0,453,8.693477297655667,medium,low,930,ECC-256
+Acoustic,Deep Ocean,917,16.6,37.4,1.02,Sandy,No,15.5,8.6,Stable,No,Stealth Command,High,8192,15500.0,201,8.327923214686956,low,medium,917,ChaCha20
+Satellite,Arctic,467,0.3,32.6,0.12,Trench,Yes,9.2,4.9,High,Yes,Data Upload,High,8192,9200.0,103,22.17913763508328,high,high,467,AES-256
+Satellite,Temperate,733,23.2,31.9,0.86,Trench,Yes,4.5,26.7,High,Yes,Routine Message,Low,2048,4500.0,169,26.11101681584072,high,high,733,AES-256
+ELF/VLF,Deep Ocean,914,21.9,33.1,0.19,Muddy,Yes,18.2,18.3,Stable,No,Routine Message,Low,256,18200.0,210,23.740405800214685,medium,low,914,AES-256
+Acoustic,Deep Ocean,379,27.6,31.8,1.33,Rocky,No,5.8,25.9,Moderate,No,Data Upload,High,512,5800.0,457,5.761803818339854,low,high,379,ChaCha20
+Cable,Coastal,199,-1.1,36.0,1.11,Rocky,Yes,5.5,19.4,High,No,Stealth Command,Low,512,5500.0,165,26.680374526868082,low,low,199,ChaCha20
+Cable,Arctic,172,18.8,32.2,1.39,Sandy,No,9.9,3.7,Moderate,No,Emergency,Low,4096,9900.0,124,13.853666769828136,medium,medium,172,AES-256
+ELF/VLF,Deep Ocean,866,1.3,30.6,1.8,Ridge,Yes,4.1,1.2,High,No,Emergency,Medium,8192,4100.0,162,14.929095812602062,high,low,866,AES-256
+ELF/VLF,Tropical,366,18.3,36.3,0.18,Trench,No,15.5,15.8,Moderate,No,Emergency,Medium,8192,15500.0,469,7.621729163312023,medium,high,366,ECC-256
+Acoustic,Temperate,392,29.7,32.1,1.4,Trench,No,4.6,14.3,Moderate,No,Emergency,High,4096,4600.0,471,23.435130152345476,high,medium,392,AES-256
+Cable,Arctic,896,22.9,31.2,1.19,Sandy,Yes,14.5,11.5,High,No,Stealth Command,High,1024,14500.0,153,9.557096961898951,low,low,896,ChaCha20
+Acoustic,Temperate,79,4.0,30.2,1.0,Rocky,Yes,4.3,4.9,Stable,No,Emergency,Medium,4096,4300.0,389,19.09912730047091,high,low,79,AES-256
+Acoustic,Coastal,307,-0.2,34.5,0.11,Trench,Yes,8.4,9.8,Stable,No,Routine Message,High,512,8400.0,303,26.01774964694828,medium,medium,307,AES-256
+Acoustic,Arctic,125,9.1,32.3,1.25,Trench,No,2.3,29.5,Moderate,No,Emergency,High,4096,2300.0,276,7.230108217801405,low,medium,125,ChaCha20
+ELF/VLF,Coastal,525,23.2,33.3,0.98,Rocky,No,17.7,26.1,Stable,No,Data Upload,High,1024,17700.0,161,18.383389100388086,medium,low,525,AES-256
+Satellite,Tropical,323,6.9,30.1,1.63,Trench,Yes,12.5,24.7,Stable,Yes,Routine Message,Medium,1024,12500.0,148,10.83041028874503,medium,high,323,AES-256
+ELF/VLF,Tropical,487,3.0,36.3,0.46,Ridge,Yes,12.1,25.3,Stable,No,Emergency,High,8192,12100.0,202,13.573171606956507,high,low,487,AES-256
+ELF/VLF,Arctic,927,19.1,31.1,0.43,Muddy,Yes,8.2,21.6,Moderate,No,Data Upload,Medium,1024,8200.0,398,16.849248535763905,medium,medium,927,AES-256
+Acoustic,Deep Ocean,817,20.8,30.4,0.76,Sandy,Yes,20.0,9.5,High,No,Data Upload,Medium,1024,20000.0,451,13.87760758198262,high,low,817,AES-256
+Satellite,Arctic,491,22.1,30.4,1.06,Ridge,Yes,4.6,24.6,High,Yes,Stealth Command,Low,8192,4600.0,433,21.2205710072894,low,medium,491,ChaCha20
+Satellite,Tropical,667,15.8,31.3,0.79,Sandy,No,5.3,9.3,Stable,Yes,Routine Message,Medium,256,5300.0,415,16.989552543856256,high,medium,667,AES-256
+Satellite,Deep Ocean,84,25.7,37.1,0.33,Ridge,Yes,15.3,18.0,High,Yes,Data Upload,High,256,15300.0,387,19.604987117854233,low,high,84,ChaCha20
+Satellite,Temperate,889,15.5,34.1,0.14,Muddy,Yes,19.0,4.7,High,Yes,Data Upload,Low,2048,19000.0,243,23.42056188487282,high,medium,889,AES-256
+Satellite,Deep Ocean,613,26.7,30.9,0.9,Rocky,No,10.5,16.7,High,Yes,Routine Message,High,1024,10500.0,359,18.943556648760936,medium,medium,613,AES-256
+ELF/VLF,Temperate,565,12.7,35.0,1.14,Rocky,Yes,7.9,26.0,Stable,No,Data Upload,Medium,512,7900.0,212,19.66338586651898,high,high,565,AES-256
+ELF/VLF,Temperate,604,1.4,32.0,0.88,Muddy,No,9.3,21.4,Moderate,No,Routine Message,Low,512,9300.0,257,19.11146356306603,high,medium,604,AES-256
+ELF/VLF,Arctic,262,26.9,33.1,1.17,Sandy,No,7.2,19.4,Stable,No,Emergency,High,512,7200.0,494,14.469315648782233,low,high,262,ChaCha20
+Cable,Arctic,661,-1.8,31.8,1.54,Ridge,No,6.6,29.0,Stable,No,Stealth Command,High,256,6600.0,218,13.436170846797953,medium,high,661,AES-256
+Satellite,Arctic,497,16.3,33.4,1.24,Ridge,No,13.2,27.6,Moderate,Yes,Data Upload,Low,8192,13200.0,210,27.49118492862531,high,medium,497,AES-256
+Cable,Tropical,323,14.8,31.5,1.48,Trench,No,5.9,20.8,Moderate,No,Routine Message,Low,4096,5900.0,117,20.18888055733932,medium,medium,323,AES-256
+ELF/VLF,Arctic,827,10.7,35.3,1.65,Trench,Yes,7.8,9.8,High,No,Emergency,Low,2048,7800.0,338,11.108828886616363,high,low,827,AES-256
+ELF/VLF,Coastal,695,22.1,36.5,0.31,Ridge,Yes,6.0,12.1,Stable,No,Routine Message,High,1024,6000.0,447,17.456192446223504,high,high,695,AES-256
+Satellite,Temperate,460,18.2,33.5,1.9,Rocky,Yes,1.8,5.8,Moderate,Yes,Routine Message,High,1024,1800.0,326,13.25871203202285,medium,low,460,AES-256
+ELF/VLF,Tropical,352,6.9,30.4,1.46,Muddy,No,13.3,16.3,Moderate,No,Emergency,Medium,2048,13300.0,353,28.342295593996866,high,medium,352,AES-256
+ELF/VLF,Temperate,858,5.1,32.9,0.47,Ridge,No,9.9,20.8,Stable,No,Stealth Command,High,8192,9900.0,453,5.188359078351868,medium,low,858,ECC-256
+Satellite,Coastal,745,21.0,30.0,0.31,Ridge,Yes,18.7,22.7,High,Yes,Routine Message,High,512,18700.0,433,10.633319942813205,high,high,745,AES-256
+ELF/VLF,Tropical,767,14.7,32.4,1.72,Trench,No,12.0,25.0,Stable,No,Emergency,Medium,512,12000.0,441,14.133920491851441,low,low,767,ChaCha20
+Cable,Temperate,99,-1.3,37.4,1.24,Trench,Yes,3.7,15.2,High,No,Routine Message,Low,512,3700.0,184,17.195245020218447,medium,high,99,AES-256
+Satellite,Deep Ocean,192,28.0,34.5,1.9,Muddy,Yes,19.7,8.9,Stable,Yes,Stealth Command,Medium,2048,19700.0,244,26.270437945903655,high,medium,192,AES-256
+ELF/VLF,Tropical,389,2.2,35.5,0.88,Trench,Yes,16.2,20.8,Stable,No,Data Upload,High,256,16200.0,450,7.197190613503597,high,medium,389,ECC-256
+Acoustic,Coastal,210,13.6,35.1,1.02,Ridge,Yes,15.7,28.8,Stable,No,Emergency,High,2048,15700.0,177,25.146622168528587,low,high,210,ChaCha20
+Acoustic,Arctic,50,9.6,34.2,1.86,Sandy,Yes,3.8,2.5,Stable,No,Stealth Command,Low,1024,3800.0,82,6.391337233924384,medium,medium,50,ECC-256
+Cable,Tropical,117,7.7,31.1,1.78,Rocky,Yes,6.4,16.1,High,No,Data Upload,Low,2048,6400.0,225,26.05785088245454,high,medium,117,AES-256
+Cable,Temperate,426,8.1,34.7,0.82,Rocky,Yes,6.2,13.3,Moderate,No,Emergency,Medium,256,6200.0,492,6.2908869468628215,low,medium,426,ChaCha20
+ELF/VLF,Tropical,707,15.1,34.9,0.62,Ridge,No,3.3,19.2,Moderate,No,Data Upload,High,4096,3300.0,420,5.456062035709026,high,medium,707,ECC-256
+Cable,Tropical,582,10.7,32.7,1.99,Trench,No,4.8,1.6,Stable,No,Data Upload,Low,2048,4800.0,424,22.424036559160538,medium,high,582,AES-256
+Acoustic,Arctic,579,14.6,36.4,1.47,Sandy,No,8.6,13.7,Stable,No,Data Upload,High,2048,8600.0,71,29.93138836920986,high,low,579,Kyber
+Cable,Coastal,313,-0.8,36.7,0.25,Ridge,No,8.9,4.7,High,No,Routine Message,High,512,8900.0,287,27.41525657435052,high,low,313,Kyber
+ELF/VLF,Deep Ocean,607,25.5,36.0,0.11,Rocky,Yes,13.7,28.7,Stable,No,Emergency,High,512,13700.0,207,19.3999604451415,high,medium,607,AES-256
+Acoustic,Deep Ocean,441,2.5,31.8,0.35,Rocky,No,1.6,9.6,High,No,Routine Message,Low,256,1600.0,87,27.93489032713829,high,low,441,Kyber
+ELF/VLF,Deep Ocean,198,22.0,32.1,0.76,Ridge,Yes,5.7,22.4,Stable,No,Emergency,Low,8192,5700.0,279,5.132500159940135,low,low,198,ChaCha20
+Satellite,Coastal,502,11.9,35.0,0.92,Sandy,No,16.5,19.4,Moderate,Yes,Routine Message,Low,256,16500.0,414,29.376679073628562,low,medium,502,ChaCha20
+Satellite,Tropical,534,21.3,36.2,1.31,Trench,Yes,12.6,20.8,Moderate,Yes,Emergency,Low,2048,12600.0,100,17.26871948146961,medium,medium,534,AES-256
+ELF/VLF,Temperate,548,-1.0,33.9,1.28,Rocky,Yes,2.0,24.2,Stable,No,Data Upload,Low,4096,2000.0,487,23.072402415544392,low,low,548,ChaCha20
+Cable,Deep Ocean,67,26.6,35.6,0.49,Rocky,No,15.3,21.2,Stable,No,Data Upload,Low,1024,15300.0,313,25.521536828833813,low,high,67,ChaCha20
+Acoustic,Arctic,218,13.0,32.1,1.77,Trench,No,19.1,18.2,High,No,Emergency,Medium,256,19100.0,332,22.96143177091384,medium,medium,218,AES-256
+Satellite,Temperate,715,3.6,31.0,0.27,Muddy,No,11.8,28.9,Moderate,Yes,Stealth Command,Medium,2048,11800.0,76,18.375918301122763,low,high,715,ChaCha20
+Satellite,Tropical,993,4.2,36.5,1.59,Sandy,Yes,7.3,24.6,High,Yes,Routine Message,High,1024,7300.0,275,16.9154871031603,low,low,993,ChaCha20
+Cable,Deep Ocean,84,0.8,31.6,0.39,Rocky,Yes,16.7,3.8,High,No,Routine Message,Medium,2048,16700.0,326,25.96456396756562,medium,medium,84,AES-256
+ELF/VLF,Temperate,540,20.7,35.8,1.49,Muddy,No,14.7,4.4,Stable,No,Emergency,Low,2048,14700.0,335,10.126939003736478,medium,high,540,AES-256
+ELF/VLF,Deep Ocean,258,4.0,34.8,0.41,Muddy,No,18.7,19.9,Stable,No,Stealth Command,Medium,256,18700.0,146,29.199851662605855,medium,medium,258,AES-256
+ELF/VLF,Coastal,612,25.6,37.5,1.57,Rocky,No,11.3,24.7,Moderate,No,Routine Message,Medium,8192,11300.0,333,22.773811970918707,high,low,612,Kyber
+ELF/VLF,Tropical,571,13.9,38.0,0.31,Ridge,No,19.6,8.2,Moderate,No,Data Upload,Low,256,19600.0,416,9.987673183457993,high,high,571,ECC-256
+Acoustic,Deep Ocean,797,7.0,35.0,0.8,Sandy,No,5.2,22.1,Moderate,No,Stealth Command,Medium,8192,5200.0,497,23.406179592462205,medium,low,797,AES-256
+ELF/VLF,Tropical,60,11.7,36.6,0.46,Rocky,No,14.7,15.9,High,No,Data Upload,Low,1024,14700.0,366,18.246000579527916,medium,low,60,AES-256
+Cable,Deep Ocean,815,22.3,37.2,1.02,Trench,Yes,16.2,15.4,High,No,Emergency,High,2048,16200.0,353,22.680752391111113,medium,medium,815,AES-256
+Cable,Coastal,183,13.1,36.2,1.15,Ridge,Yes,12.8,6.9,Moderate,No,Routine Message,High,4096,12800.0,196,24.19448753607097,high,high,183,AES-256
+Acoustic,Arctic,762,4.8,33.0,0.7,Ridge,Yes,2.2,27.0,High,No,Routine Message,High,8192,2200.0,53,7.1822544897418865,high,low,762,ECC-256
+Acoustic,Temperate,831,14.7,36.5,1.56,Muddy,No,11.8,6.4,High,No,Emergency,Low,2048,11800.0,84,17.652598908983677,low,low,831,ChaCha20
+Acoustic,Arctic,334,2.4,33.6,0.57,Trench,Yes,2.4,12.4,Moderate,No,Routine Message,High,256,2400.0,241,28.300358556423355,low,high,334,ChaCha20
+Acoustic,Temperate,541,19.0,36.9,0.22,Ridge,No,5.9,17.2,Stable,No,Stealth Command,High,4096,5900.0,98,13.016054803987856,medium,low,541,AES-256
+Cable,Temperate,588,1.3,31.8,1.59,Muddy,No,9.5,19.5,Stable,No,Emergency,High,2048,9500.0,66,19.847077438947473,high,low,588,AES-256
+Satellite,Coastal,954,20.4,33.4,1.53,Sandy,Yes,10.8,1.4,Moderate,Yes,Routine Message,Low,512,10800.0,221,14.230762037747404,high,high,954,AES-256
+Acoustic,Deep Ocean,680,16.0,31.8,0.74,Rocky,Yes,13.1,8.7,Stable,No,Stealth Command,High,8192,13100.0,269,16.35669930547749,high,high,680,AES-256
+Cable,Deep Ocean,261,8.2,30.3,0.23,Muddy,No,19.6,2.4,Moderate,No,Emergency,Low,1024,19600.0,207,18.715077948453832,medium,high,261,AES-256
+Acoustic,Arctic,66,14.4,30.3,0.31,Muddy,Yes,7.2,11.9,Stable,No,Data Upload,Low,1024,7200.0,95,18.72304949722443,low,high,66,ChaCha20
+Cable,Deep Ocean,432,10.8,36.6,1.34,Trench,No,2.9,11.7,High,No,Stealth Command,Medium,256,2900.0,422,10.043261558255896,medium,medium,432,AES-256
+Satellite,Deep Ocean,447,16.8,30.0,0.51,Sandy,No,9.8,20.0,Moderate,Yes,Data Upload,Medium,1024,9800.0,55,22.114288696995832,low,high,447,ChaCha20
+Satellite,Deep Ocean,708,26.6,36.8,1.56,Rocky,Yes,2.2,22.5,High,Yes,Stealth Command,Low,4096,2200.0,148,7.196702781066421,low,medium,708,ChaCha20
+ELF/VLF,Tropical,324,22.8,36.6,1.28,Rocky,No,10.9,9.6,Moderate,No,Data Upload,High,1024,10900.0,429,8.47061933605051,medium,medium,324,ECC-256
+ELF/VLF,Tropical,726,13.0,32.2,1.09,Ridge,No,11.7,10.2,Moderate,No,Emergency,Low,8192,11700.0,282,5.067772485358242,low,medium,726,ChaCha20
+Acoustic,Temperate,77,21.1,37.4,0.97,Trench,No,6.0,18.8,Moderate,No,Stealth Command,Medium,512,6000.0,86,7.917401603542033,low,low,77,ChaCha20
+ELF/VLF,Arctic,88,0.5,33.6,1.02,Muddy,Yes,7.2,6.3,Stable,No,Data Upload,Low,8192,7200.0,329,16.829155026297308,high,medium,88,AES-256
+Cable,Tropical,811,2.8,37.5,1.04,Ridge,No,14.2,16.7,Moderate,No,Data Upload,High,2048,14200.0,398,20.152547026395965,low,medium,811,ChaCha20
+Cable,Arctic,247,20.4,36.5,1.97,Trench,Yes,13.7,17.0,Stable,No,Routine Message,Low,4096,13700.0,351,24.857236249161563,medium,low,247,Kyber
+Cable,Arctic,592,9.7,33.4,1.81,Ridge,No,17.4,19.8,Moderate,No,Routine Message,Low,4096,17400.0,230,7.667481252835902,medium,low,592,ECC-256
+Cable,Tropical,192,25.5,36.4,0.69,Sandy,Yes,16.7,6.8,High,No,Emergency,Low,1024,16700.0,144,26.268186500411367,low,low,192,ChaCha20
+Cable,Deep Ocean,278,0.8,35.6,0.82,Sandy,Yes,15.3,10.9,Stable,No,Routine Message,Low,512,15300.0,148,23.649363138717952,high,high,278,AES-256
+ELF/VLF,Coastal,428,27.4,35.6,1.17,Rocky,No,11.2,26.0,Stable,No,Data Upload,High,512,11200.0,237,15.212957323397923,high,low,428,AES-256
+Acoustic,Coastal,684,12.9,35.0,1.87,Sandy,No,9.9,20.7,High,No,Stealth Command,Low,2048,9900.0,165,28.323451677498866,low,low,684,ChaCha20
+Cable,Coastal,748,17.1,33.8,1.0,Muddy,Yes,19.4,29.4,Moderate,No,Emergency,Medium,1024,19400.0,240,29.773236911434765,low,medium,748,ChaCha20
+ELF/VLF,Coastal,372,9.6,35.6,0.39,Rocky,No,3.0,9.1,Stable,No,Routine Message,Medium,4096,3000.0,302,10.125045251330931,medium,low,372,AES-256
+Cable,Arctic,187,0.5,31.9,0.24,Ridge,Yes,15.4,24.3,Moderate,No,Emergency,High,256,15400.0,465,14.480714624095011,low,high,187,ChaCha20
+Cable,Tropical,640,25.3,30.7,0.13,Sandy,Yes,13.9,13.5,High,No,Routine Message,High,512,13900.0,210,28.16123558974278,high,low,640,Kyber
+ELF/VLF,Tropical,836,-0.8,31.2,0.11,Rocky,Yes,2.2,22.2,Stable,No,Emergency,Low,1024,2200.0,305,23.03991376878193,low,high,836,ChaCha20
+Cable,Tropical,575,17.6,32.5,1.75,Rocky,No,1.6,18.3,High,No,Routine Message,High,1024,1600.0,372,6.202366099102193,medium,low,575,ECC-256
+Cable,Arctic,426,28.1,31.0,0.53,Trench,Yes,19.0,14.6,Moderate,No,Routine Message,Low,4096,19000.0,177,24.537862043785374,medium,low,426,Kyber
+Acoustic,Coastal,510,12.5,32.1,0.6,Sandy,Yes,17.7,19.1,Moderate,No,Emergency,Low,8192,17700.0,67,25.698522179437298,medium,low,510,AES-256
+ELF/VLF,Temperate,905,17.5,35.0,1.3,Muddy,Yes,18.3,19.8,Stable,No,Data Upload,Low,2048,18300.0,330,23.762548119132838,medium,low,905,AES-256
+ELF/VLF,Arctic,405,4.5,35.6,1.18,Ridge,No,13.8,26.3,Moderate,No,Data Upload,Medium,2048,13800.0,272,24.98842827298789,medium,high,405,AES-256
+Satellite,Temperate,937,18.8,30.5,0.67,Ridge,Yes,18.3,19.3,Stable,Yes,Emergency,High,256,18300.0,103,25.628316917319932,low,high,937,ChaCha20
+Acoustic,Coastal,407,26.6,32.3,0.47,Rocky,Yes,19.1,26.4,Stable,No,Data Upload,Low,2048,19100.0,107,9.660124669703603,low,medium,407,ChaCha20
+Cable,Arctic,341,22.2,32.7,1.42,Muddy,No,14.7,16.9,Stable,No,Routine Message,High,2048,14700.0,372,10.892293651624994,low,high,341,ChaCha20
+Acoustic,Arctic,319,26.4,35.0,1.44,Trench,Yes,18.2,14.0,High,No,Emergency,High,1024,18200.0,409,20.84396409300443,low,low,319,ChaCha20
+Satellite,Tropical,58,10.2,31.8,0.76,Ridge,No,16.7,11.9,High,Yes,Data Upload,Medium,4096,16700.0,223,27.6966532615629,medium,medium,58,AES-256
+Cable,Coastal,828,30.0,31.1,0.25,Sandy,No,16.6,18.0,Moderate,No,Routine Message,High,4096,16600.0,329,12.904914557412365,high,medium,828,AES-256
+Satellite,Tropical,654,11.6,35.5,1.87,Trench,Yes,19.0,22.7,Moderate,Yes,Stealth Command,Medium,256,19000.0,163,19.707666894876418,low,medium,654,ChaCha20
+Satellite,Tropical,69,12.2,30.9,0.75,Rocky,No,2.5,24.6,High,Yes,Stealth Command,High,8192,2500.0,337,22.07455158542831,high,low,69,Kyber
+Cable,Arctic,794,16.7,30.0,1.76,Trench,Yes,15.4,12.1,High,No,Stealth Command,Low,2048,15400.0,480,16.298715032475982,low,high,794,ChaCha20
+Acoustic,Arctic,858,11.6,35.5,0.13,Rocky,Yes,9.5,24.3,Moderate,No,Data Upload,Medium,4096,9500.0,391,22.84456137138315,low,low,858,ChaCha20
+ELF/VLF,Deep Ocean,383,29.5,32.2,0.51,Trench,No,9.0,12.6,Stable,No,Stealth Command,Low,4096,9000.0,200,27.491686132304327,high,medium,383,AES-256
+ELF/VLF,Deep Ocean,298,19.1,37.1,0.17,Trench,Yes,15.7,20.3,Stable,No,Data Upload,High,256,15700.0,499,20.60253860454594,medium,low,298,Kyber
+Satellite,Arctic,558,0.1,33.3,0.81,Trench,Yes,1.4,23.6,Moderate,Yes,Emergency,Low,1024,1400.0,176,18.494526547865824,low,low,558,ChaCha20
+Acoustic,Deep Ocean,626,0.5,35.5,0.73,Sandy,No,8.7,9.2,Stable,No,Data Upload,High,256,8700.0,204,15.968616884708476,low,high,626,ChaCha20
+Cable,Temperate,750,11.6,34.2,1.5,Rocky,No,2.2,4.7,High,No,Stealth Command,High,1024,2200.0,435,19.437156772653143,low,high,750,ChaCha20
+Satellite,Arctic,132,4.7,35.4,0.51,Rocky,No,19.7,15.3,Moderate,Yes,Emergency,Low,512,19700.0,322,13.884061295459897,high,medium,132,AES-256
+ELF/VLF,Temperate,81,-0.9,34.8,1.74,Rocky,No,18.5,7.1,High,No,Emergency,High,8192,18500.0,153,14.787052755037548,medium,low,81,AES-256
+Satellite,Temperate,252,16.3,37.4,1.0,Ridge,Yes,1.5,25.7,Moderate,Yes,Routine Message,High,256,1500.0,466,18.29643699220435,high,low,252,AES-256
+Satellite,Arctic,201,-1.5,37.6,0.98,Muddy,Yes,4.3,13.7,Moderate,Yes,Routine Message,Medium,256,4300.0,442,6.665477809770424,high,high,201,ECC-256
+Satellite,Coastal,748,1.4,32.7,1.46,Ridge,Yes,6.9,12.6,High,Yes,Emergency,Low,2048,6900.0,348,10.725634773119909,medium,low,748,AES-256
+Acoustic,Arctic,852,5.9,32.2,1.72,Muddy,No,7.0,25.1,Stable,No,Emergency,Medium,2048,7000.0,295,18.571232765335225,high,low,852,AES-256
+Acoustic,Tropical,956,5.9,37.3,1.05,Sandy,Yes,9.5,8.1,High,No,Routine Message,Medium,4096,9500.0,225,15.788203578411066,medium,low,956,AES-256
+Acoustic,Deep Ocean,652,7.2,32.8,0.34,Rocky,No,5.1,29.6,Stable,No,Data Upload,Medium,2048,5100.0,88,13.320394647812106,low,high,652,ChaCha20
+Satellite,Temperate,222,27.1,31.9,1.7,Ridge,No,1.4,6.5,High,Yes,Routine Message,Medium,512,1400.0,219,23.263728420232535,medium,medium,222,AES-256
+Cable,Coastal,949,10.8,37.1,0.26,Muddy,Yes,15.6,15.0,Stable,No,Stealth Command,High,2048,15600.0,296,22.34294018508346,low,medium,949,ChaCha20
+Satellite,Coastal,515,2.6,33.7,0.57,Sandy,Yes,3.3,12.5,Stable,Yes,Emergency,Medium,4096,3300.0,75,9.168268999834579,high,low,515,ECC-256
+ELF/VLF,Tropical,385,2.3,35.5,1.01,Muddy,Yes,6.6,22.0,Stable,No,Emergency,Low,8192,6600.0,404,26.965727884335955,high,medium,385,AES-256
+Acoustic,Deep Ocean,890,28.5,32.7,0.43,Muddy,Yes,14.7,28.5,Moderate,No,Routine Message,Low,2048,14700.0,355,17.38559066009914,low,high,890,ChaCha20
+ELF/VLF,Deep Ocean,978,4.0,33.0,1.21,Rocky,No,1.5,13.0,High,No,Routine Message,Medium,256,1500.0,458,23.536522778476137,high,high,978,AES-256
+Acoustic,Tropical,232,2.9,30.6,0.66,Ridge,Yes,2.8,22.2,Moderate,No,Emergency,Low,256,2800.0,457,19.328771231434715,medium,medium,232,AES-256
+Cable,Arctic,458,16.0,30.8,0.86,Sandy,No,19.8,25.4,Stable,No,Emergency,Medium,4096,19800.0,62,29.94231539809608,low,medium,458,ChaCha20
+Acoustic,Coastal,522,4.4,35.1,0.89,Sandy,Yes,19.9,5.9,High,No,Routine Message,Low,8192,19900.0,365,23.810078000970567,high,low,522,Kyber
+Cable,Tropical,318,-0.5,35.8,0.11,Rocky,Yes,8.6,15.0,Stable,No,Stealth Command,Low,512,8600.0,440,22.674511531086477,low,medium,318,ChaCha20
+Cable,Tropical,896,23.9,36.2,1.74,Trench,Yes,13.5,15.1,Stable,No,Emergency,Medium,1024,13500.0,362,24.464298476268777,medium,low,896,AES-256
+Satellite,Tropical,635,2.0,34.2,1.07,Sandy,Yes,3.7,28.9,High,Yes,Emergency,Medium,512,3700.0,85,8.578199638711741,medium,low,635,ECC-256
+Cable,Coastal,374,17.9,36.8,1.95,Trench,No,16.4,7.8,Moderate,No,Routine Message,Medium,2048,16400.0,222,10.113614829236582,high,high,374,AES-256
+Acoustic,Temperate,840,24.9,33.9,1.11,Muddy,No,4.9,7.8,Moderate,No,Routine Message,Medium,1024,4900.0,69,22.851602055590355,medium,high,840,AES-128
+Acoustic,Tropical,620,8.8,34.4,0.63,Ridge,No,3.7,14.0,Moderate,No,Data Upload,Low,512,3700.0,370,17.349537178271568,low,high,620,ChaCha20
+Satellite,Coastal,310,23.0,34.9,0.67,Rocky,Yes,7.5,11.1,Moderate,Yes,Data Upload,Medium,4096,7500.0,313,23.865882296502914,medium,high,310,AES-256
+Cable,Tropical,540,28.8,37.3,1.41,Sandy,No,7.1,5.2,Stable,No,Data Upload,High,8192,7100.0,449,7.572900768603626,low,medium,540,ChaCha20
+Satellite,Deep Ocean,230,5.9,33.7,0.49,Sandy,Yes,15.6,27.3,Stable,Yes,Stealth Command,High,256,15600.0,191,18.41203378711487,low,high,230,ChaCha20
+Cable,Arctic,250,13.2,34.8,1.37,Ridge,No,15.3,3.6,Moderate,No,Stealth Command,High,1024,15300.0,420,14.470539138922893,medium,medium,250,AES-256
+Cable,Arctic,404,19.3,31.5,1.74,Ridge,No,15.2,26.6,Moderate,No,Stealth Command,Medium,2048,15200.0,192,16.42500548204196,high,high,404,AES-256
+Acoustic,Coastal,879,2.1,37.9,1.99,Sandy,No,18.9,5.4,Stable,No,Routine Message,High,256,18900.0,141,20.098946801812815,medium,medium,879,AES-256
+ELF/VLF,Arctic,971,6.4,33.0,1.91,Trench,Yes,10.5,28.2,Stable,No,Data Upload,Low,1024,10500.0,403,17.557208686563254,low,low,971,ChaCha20
+Cable,Arctic,583,5.5,30.9,1.73,Ridge,Yes,11.9,7.2,High,No,Stealth Command,High,512,11900.0,371,18.496515927820916,low,medium,583,ChaCha20
+Cable,Arctic,315,14.7,31.8,0.73,Muddy,No,15.8,2.7,Moderate,No,Stealth Command,Medium,8192,15800.0,337,17.158937049890195,medium,medium,315,AES-256
+Satellite,Temperate,59,24.5,30.7,0.68,Rocky,Yes,16.5,19.6,Stable,Yes,Stealth Command,High,512,16500.0,264,15.22387942713733,high,high,59,AES-256
+Acoustic,Arctic,143,0.8,34.8,1.2,Muddy,No,10.8,2.4,Stable,No,Stealth Command,Low,1024,10800.0,496,24.29704951495613,high,medium,143,AES-256
+Satellite,Arctic,327,1.5,34.5,1.46,Sandy,Yes,16.0,9.0,Stable,Yes,Data Upload,High,2048,16000.0,391,5.305076807951113,low,low,327,ChaCha20
+ELF/VLF,Deep Ocean,981,-2.0,31.8,1.76,Trench,No,8.7,1.5,Stable,No,Emergency,Low,1024,8700.0,100,19.961067530130677,low,low,981,ChaCha20
+Satellite,Tropical,884,18.2,33.2,0.74,Ridge,No,7.3,20.6,High,Yes,Emergency,Medium,8192,7300.0,202,19.137708683074344,high,high,884,AES-256
+Satellite,Tropical,483,18.0,30.9,0.42,Ridge,Yes,3.2,19.7,Stable,Yes,Routine Message,High,4096,3200.0,235,22.904476868323805,medium,low,483,Kyber
+Cable,Deep Ocean,285,25.5,36.4,0.79,Sandy,No,11.5,26.7,Moderate,No,Data Upload,Low,512,11500.0,112,19.975734119433163,low,medium,285,ChaCha20
+Satellite,Coastal,691,22.8,34.8,0.46,Ridge,Yes,5.9,28.8,Moderate,Yes,Data Upload,Low,512,5900.0,239,25.669970695226958,low,low,691,ChaCha20
+Acoustic,Coastal,67,26.9,37.6,0.22,Trench,Yes,17.7,13.9,Stable,No,Routine Message,Low,512,17700.0,174,28.976869864100696,high,high,67,AES-256
+Satellite,Coastal,487,17.1,31.1,1.34,Rocky,No,3.2,20.4,High,Yes,Emergency,High,256,3200.0,199,13.563106429463584,medium,medium,487,AES-256
+Cable,Arctic,900,14.7,37.0,1.5,Ridge,Yes,4.7,22.9,High,No,Data Upload,Medium,1024,4700.0,363,10.683774575749675,high,high,900,AES-256
+Acoustic,Coastal,163,14.3,30.2,0.8,Trench,No,5.2,20.0,Stable,No,Routine Message,Low,8192,5200.0,107,15.589921560512073,medium,medium,163,AES-256
+Satellite,Arctic,360,20.3,35.7,1.0,Sandy,No,14.3,28.3,Stable,Yes,Routine Message,Medium,4096,14300.0,391,12.198240411893153,medium,low,360,AES-256
+ELF/VLF,Coastal,341,10.2,32.9,0.99,Sandy,Yes,2.9,23.0,High,No,Routine Message,Medium,512,2900.0,354,20.373756578816362,medium,high,341,AES-256
+Acoustic,Coastal,919,21.6,36.5,1.4,Trench,Yes,9.2,11.8,Stable,No,Stealth Command,Medium,2048,9200.0,229,27.79631022107412,low,high,919,ChaCha20
